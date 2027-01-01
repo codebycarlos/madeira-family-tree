@@ -1,11 +1,8 @@
 #!/usr/bin/env python3
-"""Writes one zoomable page for each of Lino's parents, read from people/*.md: visuals/tree.html (Augusta)
-and visuals/tree-alfredo.html (Alfredo). The two lines are never drawn together.
-
-tree_view.py fernandes-spinola writes visuals/tree-fernandes-spinola.html instead: every ancestor of the family, opening only their pages."""
+"""Writes site/tree.html: everybody, read from tree/people/*.md, starting from the youngest generation."""
 import json, pathlib, re, sys
 
-from tree import sides
+from tree import STARTS
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SKIP = set(json.loads((ROOT / "family.json").read_text()).get("skip_people", []))
@@ -115,25 +112,13 @@ def read_person(path):
     return person
 
 
-JOINT = sys.argv[1:] == ["fernandes-spinola"]
-if not JOINT:
-    people = {p.stem: person for p in sorted((ROOT / "people").glob("*.md")) if (person := read_person(p))}
-    root = json.loads((ROOT / "family.json").read_text())["root_person"]
-    headers = {p.stem: dict(re.findall(r"^(\w+): *(.*)$", p.read_text().split("---")[1], re.M)) for p in (ROOT / "people").glob("*.md") if p.stem in people}
-    for pid, side in sides(headers).items():
-        if side:
-            people[pid]["sd"] = side
-    # The sister is not an ancestor, so she has no page.
-    close_family = {"claudia": {"n": "Claudia Patricia Vieira", "p": people[root]["p"], "r": []}}
-    if missing := sorted(set(STORIES) - set(people)):
-        raise SystemExit("story for a person with no page: " + ", ".join(missing))
 for path in (ROOT / "stories").glob("*.md"):
     linked.update(re.findall(r"arquivo-abm\.madeira\.gov\.pt/descriptions/(\d+)", path.read_text()))
 PAGE = r"""<!doctype html>
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>__FIRST__’s line</title>
+<title>Madeira family tree</title>
 <style>
 :root{--ink:#1c2730;--muted:#5b6872;--edge:#7f888f;--proven:#2f4858;--archive:#0f7f78;--probable:#a85b00;--possible:#b3261e;--pick:#17567d;--bar:51px;--sheet:0px}
 *{box-sizing:border-box}
@@ -312,7 +297,7 @@ dt{color:var(--muted)}dd{margin:0}
 <div id="heads"><div id="genback" hidden>Generations back</div></div>
 <div id="bar">
   <div id="search"><input id="q" type="search" enterkeyhint="search" autocomplete="off" spellcheck="false" placeholder="Search" role="combobox" aria-label="Find a person" aria-expanded="false" aria-controls="hits"><div id="hits" role="listbox" hidden></div></div>
-  <button id="me">Back to me</button>
+  <button id="me">Youngest generation</button>
   <button id="more" aria-expanded="false" aria-controls="menu">More</button>
   <div id="menu">
     <button id="back" disabled title="Go back to the last person">&larr; Back</button>
@@ -350,7 +335,7 @@ dt{color:var(--muted)}dd{margin:0}
 <script>
 "use strict";
 const DATA = __DATA__;
-const people = DATA.people, linked = new Set(DATA.linked), STORIES = DATA.stories, ME = "carlos-vieira", SISTER = "claudia", MUM = "margarita-salazar-jimenez";
+const people = DATA.people, linked = new Set(DATA.linked), STORIES = DATA.stories, STARTS = ["sergio-andres-fernandes-vieira", "luisana-andreina-spinola-silva", "carlos-vieira"], BESIDE = "carlos-vieira", SISTER = "claudia", MUM = "margarita-salazar-jimenez";
 const BOX = 288, TALL = 44, COL = 416, ELBOW = 382, GUTTER = 20, PAIR = 52, APART = 66, OPEN_TO = innerWidth <= 760 ? 1 : 2, MAX = 2.5, FAR = 0.35;
 const $ = id => document.getElementById(id);
 const svg = $("tree"), world = $("world"), panel = $("panel"), q = $("q"), hits = $("hits");
@@ -370,7 +355,7 @@ const small = () => innerWidth <= 760;
 
 /* ---- who descends from whom, and the strongest line to each person ---- */
 const GRADES = {
-  Family: {css: "confirmed", weak: 0, word: "Family knowledge", why: "your family knows this first-hand"},
+  Family: {css: "confirmed", weak: 0, word: "Family knowledge", why: "the family knows this first-hand"},
   Confirmed: {css: "confirmed", weak: 0, word: "Confirmed", why: "the family confirmed it"},
   Proven: {css: "proven", weak: 0, word: "Proven", why: "a record names the parent"},
   "Archive record": {css: "archive", weak: 0, word: "Archive record", why: "the official archive entry names the parents and no one else fits, but nobody has read the scan yet"},
@@ -380,14 +365,15 @@ const GRADES = {
 const grade = g => GRADES[g] || GRADES.Possible;
 const kids = {}, sex = {};
 for (const id in people) if (id !== SISTER) for (const [p, g, role] of people[id].p) { (kids[p] ||= []).push([id, g]); sex[p] = role; }
-const near = {[ME]: 0}, home = {};
-for (const queue = [ME]; queue.length;) {
+const isStart = id => STARTS.includes(id), first = id => people[id].n.split(" ")[0];
+const near = Object.fromEntries(STARTS.map(id => [id, 0])), home = {};
+for (const queue = [...STARTS]; queue.length;) {
   const id = queue.shift();
   for (const [p] of people[id].p) if (!(p in near)) { near[p] = near[id] + 1; home[p] = id; queue.push(p); }
 }
-const best = {[ME]: [0, 0, 0, 0]}, via = {};
+const best = Object.fromEntries(STARTS.map(id => [id, [0, 0, 0, 0]])), via = {};
 const less = (a, b) => (a[0] - b[0] || a[1] - b[1] || a[2] - b[2] || a[3] - b[3]) < 0;
-for (const todo = new Set([ME]); todo.size;) {
+for (const todo = new Set(STARTS); todo.size;) {
   let id;
   for (const t of todo) if (!id || less(best[t], best[id])) id = t;
   todo.delete(id);
@@ -407,7 +393,7 @@ function route(id) {
 }
 /* For each depth a person sits at, the lowest worst-grade across the lines of that length. */
 const memo = {};
-const lines = id => memo[id] ||= id === ME ? {n: 1, depths: new Map([[0, 0]])} : (kids[id] || []).reduce((sum, [c, g]) => {
+const lines = id => memo[id] ||= isStart(id) ? {n: 1, depths: new Map([[0, 0]])} : (kids[id] || []).reduce((sum, [c, g]) => {
   const below = lines(c);
   below.depths.forEach((w, d) => sum.depths.set(d + 1, Math.min(sum.depths.get(d + 1) ?? 2, Math.max(w, grade(g).weak))));
   return {n: sum.n + below.n, depths: sum.depths};
@@ -461,18 +447,19 @@ function reach(id) {
   if (people[id].p.length && near[id] < top) gen(near[id] + 1, people[id].p.every(([, g]) => grade(g).weak > 0));
   return r;
 }
-reach(ME);
+STARTS.forEach(reach);
 const reachGen = id => `to Gen ${reach(id).gen}${reach(id).genWeak ? "?" : ""}`;
 const reachYear = id => reach(id).old ? reach(id).old.text + (reach(id).old.weak ? "?" : "") : "";
 const noParents = id => id !== MUM && !people[id].p.length;
-const sideNote = p => p.sd === "both" ? "both sides" : "";
 
 /* ---- words ---- */
+const above = STARTS.map(id => [id, ancestors(id)]);
+const ancestorOf = id => { const who = above.filter(([, set]) => set.has(id)).map(([s]) => first(s)); if (above.some(([s, set]) => s === BESIDE && set.has(id))) who.push(first(SISTER)); return who; };
+const originOf = id => route(id)[0]?.child ?? id;
 const greats = d => d < 3 ? "" : d === 3 ? "great-" : `${d - 2}× great-`;
 const relation = (id, d) => d === 1 ? sex[id] : greats(d) + "grand" + sex[id];
-const sideOf = p => !p.sd ? "" : p.sd === "both" ? "both sides" : p.sd + "’s side";
-const heading = c => ["You and Claudia", "Parents"][c] || capital(greats(c) + "grandparents");
-const shortHeading = c => ["You", "Parents", "Grandpar.", "Great-gp", "2× gr-gp"][c] || `${c - 2}× gr-gp`;
+const heading = c => ["Youngest generation", "Parents"][c] || capital(greats(c) + "grandparents");
+const shortHeading = c => ["Youngest", "Parents", "Grandpar.", "Great-gp", "2× gr-gp"][c] || `${c - 2}× gr-gp`;
 function dates(p) {
   if (p.b) return "born " + p.b;
   if (p.c) return "baptised " + p.c;
@@ -492,10 +479,7 @@ const depthIds = c => Object.keys(near).filter(id => near[id] === c);
 let branchDepth = 2;
 while (depthIds(branchDepth).length < 4 && depthIds(branchDepth + 1).length) branchDepth++;
 const branches = depthIds(branchDepth).map(id => {
-  let top = id;
-  while (near[top] > branchDepth - 1) top = home[top];
-  const hedge = worst(id), surname = card(id).split(" ").slice(1).join(" ") || card(id);
-  const label = `${capital(greats(near[top]) + "grand" + sex[top])}\u2019s side: ${surname}${hedge ? ` (${HEDGE[hedge].trim()})` : ""}`;
+  const hedge = worst(id), label = `${card(id)}\u2019s line${hedge ? ` (${HEDGE[hedge].trim()})` : ""}`;
   const button = $("branches").appendChild(document.createElement("button"));
   button.textContent = label;
   button.hidden = true;
@@ -545,12 +529,22 @@ function layout() {
   if (line) {
     /* Only the people on the route, one to a generation, in a single row. */
     const steps = route(line.id);
-    [ME, ...steps.map(s => s.parent)].forEach((id, col) => { put(id, id, col, false).goal = 0; });
+    [originOf(line.id), ...steps.map(s => s.parent)].forEach((id, col) => { put(id, id, col, false).goal = 0; });
     for (const s of steps) joins.push([seen.get(s.child), seen.get(s.parent), s.raw]);
   } else {
-    const me = place(ME, 0).n, sister = put(SISTER, SISTER, 0, false);
-    sister.goal = me.goal + (open.has(ME) ? PAIR / 2 : PAIR);
-    if (open.has(ME)) {
+    const floor = [];
+    let me;
+    for (const id of STARTS) {
+      const block = place(id, 0);
+      let shift = 0;
+      block.top.forEach((y, c) => { if (floor[c] !== undefined) shift = Math.max(shift, floor[c] + APART - y); });
+      for (const m of block.all) m.goal += shift;
+      block.bottom.forEach((y, c) => { floor[c] = Math.max(floor[c] ?? -Infinity, y + shift); });
+      if (id === BESIDE) me = block.n;
+    }
+    const sister = put(SISTER, SISTER, 0, false);
+    sister.goal = me.goal + (open.has(BESIDE) ? PAIR / 2 : PAIR);
+    if (open.has(BESIDE)) {
       me.goal -= PAIR / 2;
       for (const [p, g] of people[SISTER].p) joins.push([sister, seen.get(p), g]);
     }
@@ -607,12 +601,12 @@ function expander(n) {
 }
 function drawNode(n) {
   const p = people[n.id];
-  const cost = best[n.id] || best[ME];
+  const cost = best[n.id] || best[BESIDE];
   n.g = make("g", {class: `node w${cost[0] ? 2 : cost[1] ? 1 : 0}${n.repeat ? " repeat" : ""}`, tabindex: 0, role: "button"}, layers[2]);
   const gen = n.col ? `Gen ${n.col}` : "", end = !n.repeat && noParents(n.id);
-  n.g.setAttribute("aria-label", [p.n, gen, dateLine(p), sideNote(p), n.repeat ? "repeat" : "", end ? "no parents found" : "", !n.repeat && STORIES[n.id] ? "has a family story" : ""].filter(Boolean).join(", "));
+  n.g.setAttribute("aria-label", [p.n, gen, dateLine(p), n.repeat ? "repeat" : "", end ? "no parents found" : "", !n.repeat && STORIES[n.id] ? "has a family story" : ""].filter(Boolean).join(", "));
   n.g.dataset.id = n.id;
-  make("title", {}, n.g, [p.n, gen, dateLine(p), sideNote(p), end ? "No parents found" : ""].filter(Boolean).join(" · "));
+  make("title", {}, n.g, [p.n, gen, dateLine(p), end ? "No parents found" : ""].filter(Boolean).join(" · "));
   make("rect", {x: 0, y: -TALL / 2, width: BOX, height: TALL, rx: 7}, n.g);
   const tag = [n.repeat ? "repeat" : "", gen].filter(Boolean).join(" · ");
   fitText(make("text", {x: 18, y: -3}, n.g), card(n.id), BOX - 28 - (n.repeat ? 92 : gen ? 50 : 0));
@@ -747,7 +741,7 @@ function paint() {
     h.band.style.width = h.head.style.width = w + "px";
     const tiny = w < 75;
     h.head.className = tiny ? "tiny" : "";
-    const long = line && h.c === 0 ? "You" : heading(h.c);
+    const long = line && h.c === 0 ? first(originOf(line.id)) : heading(h.c);
     h.num.textContent = tiny ? (h.c % every ? "" : h.c) : h.c ? `Gen ${h.c}` : "";
     h.title.textContent = tiny ? "" : w < 205 ? shortHeading(h.c) : long;
     h.sub.textContent = tiny || line || w < 100 ? "" : h.range + (w < 250 ? "" : h.dated);
@@ -856,15 +850,16 @@ function fitTo(list, most) {
   const mid = {x: (b.x0 + b.x1) / 2, y: (b.y0 + b.y1) / 2};
   return {at: mid, sx: (a.l + a.r) / 2, sy: (a.t + a.b) / 2, to: Math.min(most, fitScale(b, a))};
 }
+const startY = () => STARTS.reduce((sum, id) => sum + nodes.get(id).goal, 0) / STARTS.length;
 function toMe(ms) {
   const a = area();
-  run({at: nodes.get(ME), sx: 20, sy: a.t + (a.b - a.t) * 0.5, to: small() ? 0.95 : 1}, ms);
+  run({at: {x: 0, y: startY()}, sx: 20, sy: a.t + (a.b - a.t) * 0.5, to: small() ? 0.6 : 0.7}, ms);
 }
-/* The first view. A narrow screen starts at the parents, with both of their buttons in sight. */
+/* The first view. A narrow screen starts at the parents, with their buttons in sight. */
 function opening(ms) {
   if (!small() || line) return toMe(ms);
   const a = area();
-  run({at: {x: COL, y: nodes.get(ME).goal}, sx: 10, sy: a.t + (a.b - a.t) * 0.5, to: 0.95}, ms);
+  run({at: {x: COL, y: startY()}, sx: 10, sy: a.t + (a.b - a.t) * 0.5, to: 0.8}, ms);
 }
 function lineView(atEnd, ms) {
   const a = area(), to = Math.max(0.9, Math.min(small() ? 0.95 : 1, fitScale(bounds, a)));
@@ -1005,7 +1000,7 @@ function record(n, kind) {
   const link = linked.has(n) ? `<a href="https://arquivo-abm.madeira.gov.pt/descriptions/${n}" target="_blank" rel="noopener noreferrer">${label}</a>` : label;
   return `<span class="source">${link} <small>no. ${n}</small></span>`;
 }
-const childs = id => id === ME ? "your" : sex[id] === "father" ? "his" : sex[id] === "mother" ? "her" : "their";
+const childs = id => isStart(id) ? `${first(id)}\u2019s` : sex[id] === "father" ? "his" : sex[id] === "mother" ? "her" : "their";
 function verdict(id, steps) {
   const weak = steps.filter(s => s.g.weak), possible = weak.filter(s => s.g.weak === 2), first = possible[0] || weak[0];
   const step = first && `the link from ${esc(called(first.child))} to ${childs(first.child)} ${first.role}, ${esc(people[first.parent].n)}`;
@@ -1023,13 +1018,13 @@ function storyPart(id) {
   const s = STORIES[id];
   if (!s) return "";
   return `<section class="story"><h3>${esc(s.title)}</h3><p>${s.text.map(esc).join(" ")}</p>
-    <dl><dt>The event</dt><dd>${esc(s.event)}</dd><dt>Link to you</dt><dd>${LINK_WORD[worst(id)]}</dd><dt>Unknown</dt><dd>${esc(s.unknown)}</dd></dl>
+    <dl><dt>The event</dt><dd>${esc(s.event)}</dd><dt>Link</dt><dd>${LINK_WORD[worst(id)]}</dd><dt>Unknown</dt><dd>${esc(s.unknown)}</dd></dl>
     ${s.records.map(n => record(n)).join("")}</section>`;
 }
 function relationPart(id, steps) {
   const all = lines(id), depth = steps.length;
-  const mine = `${HEDGE[worst(id)]}your ${relation(id, depth)}`;
-  const others = [...all.depths].filter(([d]) => d !== depth).sort((a, b) => a[0] - b[0]).map(([d, w]) => `${HEDGE[w]}your ${relation(id, d)}`);
+  const mine = `${HEDGE[worst(id)]}${first(originOf(id))}\u2019s ${relation(id, depth)}`;
+  const others = [...all.depths].filter(([d]) => d !== depth).sort((a, b) => a[0] - b[0]).map(([d, w]) => `${HEDGE[w]}${first(originOf(id))}\u2019s ${relation(id, d)}`);
   const also = others.length > 1 ? `${others.slice(0, -1).join(", ")} and ${others.at(-1)}` : others[0];
   return `<p class="kin">${esc(capital(mine))}${also ? `, and also ${esc(also)}` : ""}</p>`;
 }
@@ -1045,28 +1040,28 @@ function proofPart(id, steps) {
   const weak = steps.map((s, i) => [s, i]).filter(([s]) => s.g.weak);
   return `<div class="verdict ${css}"><b>${title}</b>${text}</div>
     <div class="strip"${tap ? "" : ' aria-hidden="true"'}>${steps.map(square).join("")}</div>
-    <div class="ends"><span>You</span><span>${esc(people[id].n)}</span></div>
+    <div class="ends"><span>${esc(people[originOf(id)].n)}</span><span>${esc(people[id].n)}</span></div>
     <p class="muted">${caption}</p>
     <div class="actions">${line ? '<button data-do="whole">Show full tree</button>' : '<button data-do="line">Show line only</button>'}<button data-do="box">Find in tree</button></div>
     <details><summary>Evidence (${plural(steps.length, "step")})</summary>
     ${all.n > 1 ? `<p class="muted">Strongest of ${all.n} lines</p>` : ""}
     ${weak.length ? `<h3>The weak steps</h3><ul class="weak">${weak.map(([s, i]) => `<li class="${s.g.css}"><b>${s.g.word}:</b> ${esc(called(s.child))} to ${childs(s.child)} ${s.role}, ${esc(called(s.parent))}. ${capital(s.g.why)}. <button class="name" data-step="${i}">show on the tree</button></li>`).join("")}</ul>` : ""}
     <h3>The line, link by link</h3>
-    <ol class="chain"><li>You</li>${steps.map(s => `<li><div class="step ${s.g.css}"><b>${["", "? ", "?? "][s.g.weak]}${s.g.word}</b>${s.role}: ${s.g.why}${s.records.length ? s.records.map(n => record(n)).join("") : s.g === GRADES.Family ? "" : "<br>no record listed"}</div>${s.parent === id ? `<b>${esc(called(id))}</b>` : who(s.parent)}</li>`).join("")}</ol></details>`;
+    <ol class="chain"><li>${esc(people[originOf(id)].n)}</li>${steps.map(s => `<li><div class="step ${s.g.css}"><b>${["", "? ", "?? "][s.g.weak]}${s.g.word}</b>${s.role}: ${s.g.why}${s.records.length ? s.records.map(n => record(n)).join("") : s.g === GRADES.Family ? "" : "<br>no record listed"}</div>${s.parent === id ? `<b>${esc(called(id))}</b>` : who(s.parent)}</li>`).join("")}</ol></details>`;
 }
 function fillPanel() {
   const id = picked;
   panel.hidden = !id;
   if (!id) { panel.innerHTML = ""; return; }
-  const p = people[id], steps = id === ME || id === SISTER ? null : route(id);
+  const p = people[id], steps = isStart(id) || id === SISTER ? null : route(id);
   let html = `<button id="close" aria-label="Close">✕</button><h2 tabindex="-1">${esc(p.n)}</h2>`;
-  if (id === ME) html += "<p>You</p>";
-  else if (id === SISTER) html += "<p>Your sister</p>";
+  if (isStart(id)) html += "<p>Youngest generation</p>";
+  else if (id === SISTER) html += `<p>Youngest generation, sister of ${esc(first(BESIDE))}</p>`;
   else html += relationPart(id, steps);
   html += storyPart(id);
   const facts = [];
   if (near[id]) facts.push(["Generation", `Gen ${near[id]}${best[id][3] !== near[id] ? ` (${best[id][3]} along the line shown below)` : ""}`]);
-  if (p.sd) facts.push(["Side", esc(p.sd === "both" ? "Augusta and Alfredo" : p.sd)]);
+  if (ancestorOf(id).length) facts.push(["Ancestor of", esc(ancestorOf(id).join(", "))]);
   if (p.b) facts.push(["Born", esc(p.b)]);
   if (p.c) facts.push(["Baptised", esc(p.c)]);
   if (p.m) facts.push(["Married", `${esc(p.m)}${p.mp ? ", " + esc(p.mp) : ""}${p.mg && grade(p.mg).weak ? ` (${p.mg.toLowerCase()} match)` : ""}${p.mr ? p.mr.map(n => record(n, "marriage")).join("") : ""}`]);
@@ -1078,7 +1073,7 @@ function fillPanel() {
     if (found) facts.push([label, `${who(found[0])}<br><span class="muted">${grade(found[1]).word}: ${grade(found[1]).why}</span>`]);
     else facts.push([label, "Not known"]);
   }
-  if (kids[id]) facts.push(["Child you descend from", kids[id].map(([c, g]) => who(c) + (grade(g).weak ? `<br><span class="muted">${grade(g).word} link</span>` : "")).join("<br>")]);
+  if (kids[id]) facts.push(["Child on the line", kids[id].map(([c, g]) => who(c) + (grade(g).weak ? `<br><span class="muted">${grade(g).word} link</span>` : "")).join("<br>")]);
   html += `<dl class="facts">${facts.map(([a, b]) => `<dt>${a}</dt><dd>${b}</dd>`).join("")}</dl>`;
   panel.innerHTML = html;
   /* The strip needs the panel's width, so the proof is added once the panel is on the page. */
@@ -1128,7 +1123,7 @@ book.addEventListener("click", e => {
 const deep = $("deep");
 let ends = null, deepTop = 0;
 function lineEnds() {
-  const last = id => id !== ME && id !== SISTER && id in near && noParents(id), taken = new Set(), rows = [];
+  const last = id => !isStart(id) && id !== SISTER && id in near && noParents(id), taken = new Set(), rows = [];
   /* Two parents of one child who both end a line share a row. */
   for (const id in people) {
     const pair = people[id].p.map(x => x[0]);
@@ -1147,8 +1142,8 @@ function lineEnds() {
 }
 function listDeep() {
   ends ||= lineEnds();
-  const first = reach(ME).old;
-  $("deepsum").textContent = first ? `Earliest year: ${first.text}${first.weak ? "?" : ""}.` : "";
+  const oldest = STARTS.map(id => reach(id).old).filter(Boolean).sort((a, b) => a.year - b.year)[0];
+  $("deepsum").textContent = oldest ? `Earliest year: ${oldest.text}${oldest.weak ? "?" : ""}.` : "";
   const rows = [...ends]
     .sort((a, b) => a.year - b.year || b.gen - a.gen || people[a.id].n.localeCompare(people[b.id].n)).slice(0, 20);
   $("deeplist").innerHTML = rows.map(r => {
@@ -1181,10 +1176,10 @@ const index = Object.keys(people).map(id => {
 let found = [], active = 0;
 function describe(id) {
   const p = people[id], child = kids[id]?.map(([c, g]) => `${HEDGE[grade(g).weak]}${sex[id]} of ${called(c)}`).join(" and ");
-  const depth = id === ME || id === SISTER ? 0 : best[id][3];
-  return [STORIES[id]?.title, p.sd === "both" ? sideOf(p) : "", dates(p) + (p.m && p.mp && dates(p).includes("married") ? ", " + p.mp : ""),
-    id === ME ? "you" : id === SISTER ? "your sister" : child,
-    depth > 1 ? `${HEDGE[worst(id)]}your ${relation(id, depth)}` : ""].filter(Boolean).join(" · ");
+  const depth = isStart(id) || id === SISTER ? 0 : best[id][3];
+  return [STORIES[id]?.title, dates(p) + (p.m && p.mp && dates(p).includes("married") ? ", " + p.mp : ""),
+    isStart(id) || id === SISTER ? "youngest generation" : child,
+    depth > 1 ? `${HEDGE[worst(id)]}${first(originOf(id))}\u2019s ${relation(id, depth)}` : ""].filter(Boolean).join(" · ");
 }
 function lookFor(text) {
   const want = plain(text).split(/[\s,]+/).filter(Boolean), out = [];
@@ -1349,7 +1344,7 @@ $("whole").onclick = () => history.back();
 $("in").onclick = () => zoomBy(1.5);
 $("out").onclick = () => zoomBy(1 / 1.5);
 $("fit").onclick = () => run(fitTo(nodes.values(), 1));
-$("me").onclick = () => { stop(); reveal(ME); toMe(); };
+$("me").onclick = () => { stop(); toMe(); };
 $("back").onclick = () => history.back();
 $("lost").onclick = () => run(centred(middle(), Math.max(k, 0.6)));
 let full = false;
@@ -1370,80 +1365,23 @@ $("back").disabled = !(history.state?.n > 0);
 chrome();
 show(hashId());
 if (picked) run(centred(nodes.get(picked), small() ? 0.95 : 1), 0); else opening(0);
-document.title = "__FIRST__’s line";
+document.title = "Madeira family tree";
 </script>
 </html>
 """
 
 
-def line_data(head):
-    """Carlos, his parents, his sister and the ancestors of one of Lino's parents, at every grade."""
-    keep, queue = {root, *(p[0] for p in people[root]["p"]), head}, [head]
+def family_data():
+    """The youngest generation and every ancestor, at every grade, found by following parent links."""
+    found, queue = {}, [pid for pid in STARTS]
     for pid in queue:
-        for parent, _, _ in people[pid]["p"]:
-            if parent in people and parent not in keep:
-                keep.add(parent)
-                queue.append(parent)
-    shown_people = {pid: dict(p) for pid, p in people.items() if pid in keep}
-    for p in shown_people.values():
-        p["p"] = [parent for parent in p["p"] if parent[0] in keep]
-        if p.get("s") not in keep:
-            p.pop("s", None)
-    stories = {pid: s for pid, s in STORIES.items() if pid in keep}
-    shown = {r for p in shown_people.values() for r in p["r"] + p.get("mr", [])} | {r for s in stories.values() for r in s["records"]}
-    return {"people": {**close_family, **shown_people}, "linked": sorted(linked & shown), "stories": stories}
-
-
-LEO = "fernandes-spinola-family"
-# Wording and layout that differ when the tree starts at the family. Each old text must occur exactly once.
-LEO_PAGE = [
-    ('ME = "carlos-vieira", SISTER = "claudia", MUM = "margarita-salazar-jimenez"', f'ME = "{LEO}", SISTER = "", MUM = ""'),
-    ('<title>__FIRST__\u2019s line</title>', '<title>the family\u2019s tree</title>'),
-    ('document.title = "__FIRST__\u2019s line";', 'document.title = "the family\u2019s tree";'),
-    ('>Back to me</button>', '>Back to the family</button>'),
-    ('why: "your family knows this first-hand"', 'why: "the family knows this first-hand"'),
-    ('["You and Claudia", "Parents"]', '["The family", "Parents"]'),
-    ('["You", "Parents", "Grandpar.",', '["The family", "Parents", "Grandpar.",'),
-    ('line && h.c === 0 ? "You" :', 'line && h.c === 0 ? "The family" :'),
-    ('id === ME ? "your" :', 'id === ME ? "the family\u2019s" :'),
-    ('<dt>Link to you</dt>', '<dt>Link to the family</dt>'),
-    ('const mine = `${HEDGE[worst(id)]}your ', 'const mine = `${HEDGE[worst(id)]}the family\u2019s '),
-    ('`${HEDGE[w]}your ', '`${HEDGE[w]}the family\u2019s '),
-    ('`${HEDGE[worst(id)]}your ${relation(id, depth)}` : ""', '`${HEDGE[worst(id)]}the family\u2019s ${relation(id, depth)}` : ""'),
-    ('<div class="ends"><span>You</span>', '<div class="ends"><span>The family</span>'),
-    ('<ol class="chain"><li>You</li>', '<ol class="chain"><li>The family</li>'),
-    ('html += "<p>You</p>";', 'html += "<p>The tree starts here</p>";'),
-    ('id === ME ? "you" :', 'id === ME ? "the tree starts here" :'),
-    ('"Child you descend from"', '"Child the family descends from"'),
-    ('const sideNote = p => p.sd === "both" ? "both sides" : "";', 'const sideNote = p => p.ns > 1 ? p.ns + " sides" : "";'),
-    ('p.sd === "both" ? sideOf(p) : "", dates(p)', 'p.ns > 1 ? p.ns + " sides" : "", dates(p)'),
-    ('esc(p.sd === "both" ? "Augusta and Alfredo" : p.sd)', 'esc(p.sd)'),
-    ('`${capital(greats(near[top]) + "grand" + sex[top])}\\u2019s side: ${surname}', '`${capital("grand" + sex[id])}\\u2019s side: ${card(id)}'),
-]
-
-
-def fernandes_spinola_data():
-    """the family and every ancestor, at every grade. Pages are found by following parent links, so no other page is opened."""
-    found, queue = {}, [LEO]
-    for pid in queue:
-        if pid not in found and (person := read_person(ROOT / "people" / (pid + ".md"))):
+        if pid not in found and (person := read_person(ROOT / "tree" / "people" / (pid + ".md"))):
             found[pid] = person
             queue += [parent for parent, _, _ in person["p"]]
     for p in found.values():
         p["p"] = [parent for parent in p["p"] if parent[0] in found]
         if p.get("s") not in found:
             p.pop("s", None)
-    # The four grandparents are the sides, all named the same way.
-    for parent, _, _ in found[LEO]["p"]:
-        for head, _, _ in found[parent]["p"]:
-            above = [head]
-            for pid in above:
-                above += [x[0] for x in found[pid]["p"] if x[0] not in above]
-            for pid in above:
-                found[pid].setdefault("heads", []).append(found[head]["n"])
-    for p in found.values():
-        if heads := p.pop("heads", []):
-            p["ns"], p["sd"] = len(heads), ", ".join(heads)
     below = {}
     for pid, p in found.items():
         for parent, _, _ in p["p"]:
@@ -1457,31 +1395,18 @@ def fernandes_spinola_data():
             if wed := [re.search(r"\d{4}", found[x]["m"]).group() for x in level if "m" in found[x]]:
                 p["h"] = [["child", "grandchild"][depth - 1] if depth < 3 else "descendant", min(wed), depth]
             level, depth = [c for x in level for c in below.get(x, [])], depth + 1
-    stories = {pid: s for pid, s in STORIES.items() if pid in found}
-    shown = {r for p in found.values() for r in p["r"] + p.get("mr", [])} | {r for s in stories.values() for r in s["records"]}
-    return {"people": found, "linked": sorted(linked & shown), "stories": stories}
+    if missing := sorted(set(STORIES) - set(found)):
+        raise SystemExit("story for a person with no page: " + ", ".join(missing))
+    # A sister of a starting person is not an ancestor, so she has no page.
+    sister = {"claudia": {"n": "Claudia Patricia Vieira", "p": found["carlos-vieira"]["p"], "r": []}}
+    shown = {r for p in found.values() for r in p["r"] + p.get("mr", [])} | {r for s in STORIES.values() for r in s["records"]}
+    return {"people": {**sister, **found}, "linked": sorted(linked & shown), "stories": STORIES}
 
 
 def write(file, template, data):
     page = template.replace("__DATA__", json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c"))
-    (ROOT / "visuals" / file).write_text(page)
+    (ROOT / "site" / file).write_text(page)
     print(file, len(data["people"]), "people,", len(data["stories"]), "stories")
 
 
-if JOINT:
-    template = PAGE
-    # The sister's place beside the root has no counterpart here.
-    first = template.index("    const me = place(ME, 0).n, sister")
-    last = template.index("  for (const [key, n] of nodes) if (!seen.has(key)) drop(n);")
-    template = template[:first] + "    place(ME, 0);\n  }\n" + template[last:]
-    for old, new in LEO_PAGE:
-        assert template.count(old) == 1, old
-        template = template.replace(old, new)
-    write("tree-fernandes-spinola.html", template, fernandes_spinola_data())
-    sys.exit()
-
-
-for file, first, head in (("tree.html", "Augusta", "augusta-vieira-cha-cha"),
-                          ("tree-alfredo.html", "Alfredo", "alfredo-vieira-alves")):
-    data = line_data(head)
-    write(file, PAGE.replace("__FIRST__", first), data)
+write("tree.html", PAGE, family_data())

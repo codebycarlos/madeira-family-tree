@@ -1,5 +1,5 @@
 import os,re,sqlite3,collections,datetime as D
-R='/Users/carlossalazar/Code/familia-vieira/'
+R='~/Code/familia-vieira/'
 P={}
 for f in os.listdir(R+'people'):
     t=open(R+'people/'+f).read()

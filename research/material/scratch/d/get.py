@@ -1,5 +1,5 @@
 import json,sys,os,time,urllib.request,urllib.parse
-B='https://arquivo-abm.madeira.gov.pt/api';S='/Users/carlossalazar/Code/familia-vieira/research/scans'
+B='https://arquivo-abm.madeira.gov.pt/api';S='~/Code/familia-vieira/research/scans'
 def get(u):
     time.sleep(2.1); return urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'family-history-research'}),timeout=90).read()
 def walk(o):

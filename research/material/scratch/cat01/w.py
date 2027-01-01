@@ -1,5 +1,5 @@
 import json,re
-o='/Users/carlossalazar/Code/familia-vieira/research/reports/1819/01.md'
+o='~/Code/familia-vieira/research/reports/1819/01.md'
 D='https://arquivo-abm.madeira.gov.pt/descriptions/'
 L=["# 1819 marriage: catalogue survey of death books","",
 "Metadata only, from `/api/descriptions` and `/digitalobjects`. No page images were opened.","",

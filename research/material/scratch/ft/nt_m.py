@@ -21,7 +21,7 @@ def n(s):
 def key(name): # first name + last surname-ish tokens
   t=[w for w in n(name).split() if w not in('de','da','do','dos','das','o','a','e','or')]; return t
 P={}
-for f in glob.glob('/Users/carlossalazar/Code/familia-vieira/people/*.md'):
+for f in glob.glob('~/Code/familia-vieira/people/*.md'):
   t=open(f).read(); g=lambda k:(re.search('^'+k+': (.*)$',t,re.M) or [0,''])[1]
   P[g('id')]=(g('name'),g('spouse'))
 def has(T,name):

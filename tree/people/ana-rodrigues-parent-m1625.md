@@ -1,0 +1,33 @@
+---
+id: ana-rodrigues-parent-m1625
+name: Ana Rodrigues
+lines: [pita, coelho]
+spouse: sebastiao-rodrigues-parent-m1625
+father: unknown
+father_grade: none
+mother: unknown
+mother_grade: none
+parent_records: []
+weakest_link: Probable
+reports: [climb/round3-3]
+---
+
+# Ana Rodrigues
+
+## Parents
+
+- Father: not known.
+- Mother: not known.
+
+## Marriage
+
+- Spouse: [Sebastião Rodrigues](sebastiao-rodrigues-parent-m1625.md)
+- No marriage entry has been identified.
+
+## Child on this line
+
+- [Maria Rodrigues](maria-rodrigues-parent-m1654.md)
+
+## Notes
+
+- Dead by 1625.

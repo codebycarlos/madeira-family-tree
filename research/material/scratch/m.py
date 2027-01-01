@@ -1,7 +1,7 @@
 import numpy as np
 from PIL import Image, ImageOps
 from scipy import ndimage as nd, optimize
-D='/Users/carlossalazar/Code/familia-vieira/research/scans/'
+D='~/Code/familia-vieira/research/scans/'
 def load(p): return np.asarray(Image.open(D+p).convert('L')).astype(float)
 def ink(x): # 0 = paper, 1 = black
     bg=nd.gaussian_filter(nd.grey_closing(x,size=15),8); return np.clip(1-x/np.maximum(bg,1),0,1)

@@ -1,5 +1,5 @@
 import sys
-h=open('/Users/carlossalazar/Code/familia-vieira/visuals/tree.html').read()
+h=open('~/Code/familia-vieira/visuals/tree.html').read()
 h=h.replace('<script>','<script>const T0=performance.now();',1)
 extra='''
 const T1=performance.now();

@@ -1,0 +1,33 @@
+---
+id: francisco-rodrigues-parent-m1638
+name: Francisco Rodrigues
+lines: [pita, coelho, gaspar, espirito-santo]
+spouse: barbara-fernandes-parent-m1638
+father: unknown
+father_grade: none
+mother: unknown
+mother_grade: none
+parent_records: []
+weakest_link: Probable
+reports: [climb/round3-32]
+---
+
+# Francisco Rodrigues
+
+## Parents
+
+- Father: not known.
+- Mother: not known.
+
+## Marriage
+
+- Spouse: [Bárbara Fernandes](barbara-fernandes-parent-m1638.md)
+- No marriage entry has been identified.
+
+## Child on this line
+
+- [Madalena Rodrigues](madalena-rodrigues-m1638.md)
+
+## Notes
+
+- Dead by 1638.

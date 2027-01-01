@@ -4,7 +4,7 @@ Chá-Chá began as a byname added to Vieira. The records spell it Xáxá, Chách
 
 ## When it appears
 
-- **1797 and 1828:** The catalogue titles for the marriages of [Francisco Vieira](../people/francisco-vieira-m1797.md) and his son [Manuel](../people/manuel-vieira-cha-cha-m1828.md) say only "Vieira".
+- **1797 and 1828:** The catalogue titles for the marriages of [Francisco Vieira](../tree/people/francisco-vieira-m1797.md) and his son [Manuel](../tree/people/manuel-vieira-cha-cha-m1828.md) say only "Vieira".
 - **1861:** Two marriage entries look back and use the name. One calls António's parents "Francisco Vieira Xáxá e Barbara Gonsalves" ([166315](https://arquivo-abm.madeira.gov.pt/descriptions/166315)). The other calls João's father "Manoel Vieira Xáxá" and his grandfather "Francisco Vieira Xáxá" ([166316](https://arquivo-abm.madeira.gov.pt/descriptions/166316)).
 - **From December 1861:** The indexed baptisms of the family's children use Vieira Chá-chá.
 - **1966:** Augusta's marriage entry uses Vieira Chá-Chá.
@@ -25,6 +25,6 @@ No report found an explanation. The meaning and the reason for the name are unkn
 - **Barbeiro:** Manuel Nunes. The word means barber.
 - **Carpinteiro:** Manuel Gonçalves. The word means carpenter.
 - **das Cruzes:** Manuel Rodrigues.
-- **de Gaspar:** the da Silva family on the [Gaspar line](../lines/gaspar.md).
+- **de Gaspar:** the da Silva family on the [Gaspar line](../tree/lines/gaspar.md).
 - **o pé de bolo:** Manuel de Ponte, father and son. The last word is fairly clear.
 - **Português:** Pedro Fernandes.

@@ -1,0 +1,37 @@
+---
+id: francisco-pita-m1676
+name: Francisco Pita
+lines: [pita, chacha]
+spouse: antonia-vieira-m1676
+married: 1676
+marriage_place: Canhas
+marriage_record: 170358
+marriage_grade: Proven
+father: diogo-fernandes-pita-m1641
+father_grade: Proven
+mother: ines-rodrigues-m1641
+mother_grade: Proven
+parent_records: [170358]
+weakest_link: Proven
+reports: [result-pita, result2-pita, r2-simao, climb/7]
+---
+
+# Francisco Pita
+
+## Parents
+
+- Father: [Diogo Fernandes Pita](diogo-fernandes-pita-m1641.md). **Proven**.
+- Mother: [Inês Rodrigues](ines-rodrigues-m1641.md). **Proven**.
+
+Records for this step: [170358](https://arquivo-abm.madeira.gov.pt/descriptions/170358).
+
+## Marriage
+
+- Spouse: [Antónia Vieira](antonia-vieira-m1676.md)
+- Date and place: 1676, Canhas
+- Record: [170358](https://arquivo-abm.madeira.gov.pt/descriptions/170358). **Proven** as this person's marriage.
+
+## Children on these lines
+
+- [Maria Vieira Pita](maria-vieira-pita-m1700.md)
+- [Isabel Vieira Pita](isabel-vieira-pita-m1705.md)

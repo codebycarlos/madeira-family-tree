@@ -1,5 +1,5 @@
 import os,re
-R='/Users/carlossalazar/Code/familia-vieira/'; P=R+'people/'
+R='~/Code/familia-vieira/'; P=R+'people/'
 U=lambda i:f"[{i}](https://arquivo-abm.madeira.gov.pt/descriptions/{i})"
 T={}
 def get(i):

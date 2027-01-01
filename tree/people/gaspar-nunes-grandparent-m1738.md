@@ -1,0 +1,29 @@
+---
+id: gaspar-nunes-grandparent-m1738
+name: Gaspar Nunes
+lines: [gaspar]
+spouse: maria-rodrigues-grandparent-m1738
+father: unknown
+father_grade: none
+mother: unknown
+mother_grade: none
+parent_records: []
+weakest_link: Probable
+reports: [r2-rbrava]
+---
+
+# Gaspar Nunes
+
+## Parents
+
+- Father: not known.
+- Mother: not known.
+
+## Marriage
+
+- Spouse: [Maria Rodrigues](maria-rodrigues-grandparent-m1738.md)
+- No marriage entry has been identified.
+
+## Child on this line
+
+- [Maria da Ascensão](maria-da-ascensao-parent-m1738.md)

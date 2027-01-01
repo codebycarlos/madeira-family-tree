@@ -15,10 +15,10 @@ Images not reached: none.
 
 ## Possible matches to people/
 
-- **Image 288, 7 May 1592:** burial of Antão Brás, farmer. His widow and executor is Joana da Costa, matching [Antão Brás](../../people/antao-bras-parent-m1598.md) and [Joana da Costa](../../people/joana-da-costa-parent-m1598.md). The entry also asks for a mass for a woman read as C[atarina?] Vaz, taken to be an earlier wife. The image was re-checked at higher zoom.
+- **Image 288, 7 May 1592:** burial of Antão Brás, farmer. His widow and executor is Joana da Costa, matching [Antão Brás](../../tree/people/antao-bras-parent-m1598.md) and [Joana da Costa](../../tree/people/joana-da-costa-parent-m1598.md). The entry also asks for a mass for a woman read as C[atarina?] Vaz, taken to be an earlier wife. The image was re-checked at higher zoom.
 - **Image 242, 16 July 1581:** confirmation of Estêvão, son of the same couple.
-- **Image 235, May 1611:** baptism of Guiomar, daughter of Tomé Rodrigues and Guiomar? Camacha, probably [Tomé Rodrigues Tinoco](../../people/tome-rodrigues-tinoco-m1598.md) and his wife. The mother's first name is corrected between the lines.
-- **Image 235, 2 May 1611:** baptism of Joana, daughter of António Lopes Sardinha and Maria Afonso, a likely match for [António Lopes](../../people/antonio-lopes-parent-m1646.md) and Maria Afonso.
+- **Image 235, May 1611:** baptism of Guiomar, daughter of Tomé Rodrigues and Guiomar? Camacha, probably [Tomé Rodrigues Tinoco](../../tree/people/tome-rodrigues-tinoco-m1598.md) and his wife. The mother's first name is corrected between the lines.
+- **Image 235, 2 May 1611:** baptism of Joana, daughter of António Lopes Sardinha and Maria Afonso, a likely match for [António Lopes](../../tree/people/antonio-lopes-parent-m1646.md) and Maria Afonso.
 - The "m1598" in the Antão Brás and Joana da Costa file names is after this death. It dates a child's marriage, so it does not conflict.
 
 ## Index

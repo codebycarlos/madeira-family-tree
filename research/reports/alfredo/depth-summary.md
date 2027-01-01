@@ -49,7 +49,7 @@ None is strong. The Pedro João Vieira line passes through one daughter. Of Diog
 
 ## Stories
 
-See [stories/alfredo.md](../../../stories/alfredo.md).
+See [stories/alfredo.md](../../../stories/README.md).
 
 ## Open ends
 

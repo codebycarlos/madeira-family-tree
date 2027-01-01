@@ -1,0 +1,29 @@
+---
+id: joao-nunes-parent-m1684
+name: João Nunes
+lines: [pita]
+spouse: maria-de-azeredo-parent-m1684
+father: unknown
+father_grade: none
+mother: unknown
+mother_grade: none
+parent_records: []
+weakest_link: Probable
+reports: [climb/6]
+---
+
+# João Nunes
+
+## Parents
+
+- Father: not known.
+- Mother: not known.
+
+## Marriage
+
+- Spouse: [Maria de Azeredo](maria-de-azeredo-parent-m1684.md)
+- No marriage entry has been identified.
+
+## Child on this line
+
+- [Manuel Nunes de Azeredo](manuel-nunes-de-azeredo-m1684.md)

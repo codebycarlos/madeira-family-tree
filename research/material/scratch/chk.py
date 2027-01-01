@@ -1,6 +1,6 @@
 import re,pathlib,collections
 P={}
-for f in pathlib.Path('/Users/carlossalazar/Code/familia-vieira/people').glob('*.md'):
+for f in pathlib.Path('~/Code/familia-vieira/people').glob('*.md'):
     t=f.read_text()
     if t.startswith('---'): P[f.stem]=dict(re.findall(r'^(\w+): *(.*)$',t.split('---')[1],re.M))
 C={'Confirmed':0,'Proven':0,'Probable':1,'Possible':2}

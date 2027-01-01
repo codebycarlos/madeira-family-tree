@@ -57,4 +57,4 @@ Three ancestor couples needed a dispensation for third-degree kinship, which mea
 - No burial, confirmation or baptism book was read for this report, and no godparents or witnesses were tabulated.
 - No will, chapel file, court file or published work was opened. Court files have no scans where earlier reports checked.
 - Passports: only "Vieira Alves" and "Coito Pita" live searches (first 50 results), plus local index names. Ferreira, Santos, Gaspar and Espírito Santo were not searched systematically.
-- Ancestors before 1800 were not searched for stories. Those shared with Augusta are in [proven-lives](../../../stories/proven-lives.md).
+- Ancestors before 1800 were not searched for stories. Those shared with Augusta are in [proven-lives](../../../stories/README.md).

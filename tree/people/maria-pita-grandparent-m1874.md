@@ -1,0 +1,25 @@
+---
+id: maria-pita-grandparent-m1874
+name: Maria Pita
+lines: []
+father: unknown
+father_grade: none
+mother: unknown
+mother_grade: none
+parent_records: [159430]
+weakest_link: Probable
+reports: [sergio-luisana/sergio/summary]
+---
+
+# Maria Pita
+
+## Parents
+
+- Father: unknown.
+- Mother: unknown.
+
+Named in [159430](https://arquivo-abm.madeira.gov.pt/descriptions/159430).
+
+## Child on this line
+
+- [Ana Pita](ana-pita-parent-m1874.md)

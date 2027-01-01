@@ -5,7 +5,7 @@ In the next actions, "agent" means an AI research session and "owner" means you.
 ## What we do now
 
 - We trace mainly from parish marriage entries in the Madeira regional archive (ABM) online catalogue, reading scans where the catalogue gives only a title.
-- Each parent link has a grade, defined in [README.md](../README.md). Dead ends are recorded in [ruled-out](../ruled-out/) and [open-leads.md](open-leads.md).
+- Each parent link has a grade, defined in [README.md](../README.md). Dead ends are recorded in [ruled-out](../tree/ruled-out/) and [open-leads.md](open-leads.md).
 - We have also used burials, some baptisms, chapel and court catalogue titles, passports and the [Vinculum wills database](https://www.vinculum-database.fcsh.unl.pt/index.php/will-2054). See [searched.md](searched.md) and [reports](reports/).
 - The tree has 828 people and passes `scripts/tree.py check`. 322 have neither parent recorded, and 41 of those have a marriage record.
 
@@ -24,7 +24,7 @@ In the next actions, "agent" means an AI research session and "owner" means you.
 - **Unindexed books were read for one name at a time.** [Ponta do Sol baptisms 23990](https://arquivo-abm.madeira.gov.pt/descriptions/23990) was searched for Pita up to image 142 of 359, so other families there need another pass.
 - **Some sources are barely used.** These include the burials in [Ponta do Sol book 36003](https://arquivo-abm.madeira.gov.pt/descriptions/36003) (folios 140 to 184) and most [confirmation rolls, 1643 to 1774](https://arquivo-abm.madeira.gov.pt/descriptions/2828).
 - **The diocesan archive hasn't been asked.** A [drafted request](reports/1819/dispensa.md) for marriage dispensation files is unsent.
-- **Notes disagree.** The 1819 couple is Proven on the [person page](../people/joao-coelho-m1819.md) but still Probable in `open-leads.md`, `ruled-out/not-established.md` and the research README.
+- **Notes disagree.** The 1819 couple is Proven on the [person page](../tree/people/joao-coelho-m1819.md) but still Probable in `open-leads.md`, `tree/ruled-out/not-established.md` and the research README.
 
 ## Next actions, best first
 

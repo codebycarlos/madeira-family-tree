@@ -5,7 +5,7 @@ Every 32nd person with an unknown parent, sorted by id, from index 0: 11 people.
 
 ### Manuel Vieira "da Levada" (manuel-vieira-da-levada-parent-m1695): Probable
 
-Proposed: he is [manuel-vieira-m1668](../../../people/manuel-vieira-m1668.md), so his parents are Simão Vieira and Isabel Fernandes, already in the tree.
+Proposed: he is [manuel-vieira-m1668](../../../tree/people/manuel-vieira-m1668.md), so his parents are Simão Vieira and Isabel Fernandes, already in the tree.
 
 - Canhas baptisms, book [42092](https://arquivo-abm.madeira.gov.pt/descriptions/42092), image 193 (scans/42092/0193.jpg): 28 December 1671, Maria, daughter of Manuel Vieira and **Isabel** da Luz, godfather Fr Sebastião Marques. Read from the scan.
 - Same book, image 182: 9 October 1669, Francisco, son of the same couple. Image 205: 13 February 1674, Isabel (already in r2-canhas-bapt).

@@ -8,7 +8,7 @@
 
 - Carla Raquel da Silva Matos, *Elite municipal da Ponta do Sol: 1878-1886*, master's thesis, Universidade da Madeira, 2015, table 3 (about p. 36). [PDF](https://digituma.uma.pt/server/api/core/bitstreams/87322614-90c2-4770-bfe1-0564ba9a6f2b/content).
 - The table lists him among the makers of cane spirit, citing the *Inquérito Industrial de 1890*, p. 390. I did not read that source.
-- The name matches [António da Silva de Gaspar](../../people/antonio-da-silva-de-gaspar-parent-m1869.md), father of a bride of 1869, on **Alfredo's side**. It may be him, a son or a namesake. Nothing here names parents or ties him to Augusta's Gaspar line.
+- The name matches [António da Silva de Gaspar](../../tree/people/antonio-da-silva-de-gaspar-parent-m1869.md), father of a bride of 1869, on **Alfredo's side**. It may be him, a son or a namesake. Nothing here names parents or ties him to Augusta's Gaspar line.
 - Next: his Canhas death entry, or a child's marriage after 1869, to fix who he was.
 
 ### Ponta do Sol investigation files, 1837-1861

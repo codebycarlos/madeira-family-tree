@@ -15,9 +15,9 @@ A section headed "Famílias da Madeira e Pórto Santo: Pitas Fernandes" (Cónego
 - Manuel's son Francisco Fernandes married Maria Pita in Ponta do Sol in 1658. She was a daughter of João Pita and Isabel Fernandes. The book marks João Pita with a footnote "(1)", which I did not find in the machine text.
 - Among the couple's children it lists **"Ana Fernandes, mulher de Francisco Gomes Jardim"**. It gives no date for her marriage.
 
-**Conflict.** The tree's [Ana Fernandes](../../people/ana-fernandes-m1700.md), wife of Francisco Gomes Jardim, is daughter of Manuel Fernandes "do Lanço" and Maria Rodrigues. That rests on [169592](https://arquivo-abm.madeira.gov.pt/descriptions/169592) (Canhas, 1700, book 41777 image 37), read in `research/reports/climb/16.md`, not by me. The parish entry outranks the book, so change no grade on this.
+**Conflict.** The tree's [Ana Fernandes](../../tree/people/ana-fernandes-m1700.md), wife of Francisco Gomes Jardim, is daughter of Manuel Fernandes "do Lanço" and Maria Rodrigues. That rests on [169592](https://arquivo-abm.madeira.gov.pt/descriptions/169592) (Canhas, 1700, book 41777 image 37), read in `research/reports/climb/16.md`, not by me. The parish entry outranks the book, so change no grade on this.
 
-The book's version would explain why Ana's daughter is called [Isabel Pita](../../people/isabel-pita-m1722.md). Worth one check: reread 169592 image 37 for both parents' names, and read the 1658 marriage (index id 602504 according to `r2-noronha-pita.md`; image number not established).
+The book's version would explain why Ana's daughter is called [Isabel Pita](../../tree/people/isabel-pita-m1722.md). Worth one check: reread 169592 image 37 for both parents' names, and read the 1658 marriage (index id 602504 according to `r2-noronha-pita.md`; image number not established).
 
 The same section says Maria José Pita married, about 1736, Alferes Francisco do Couto Pita, son of Martim Gonçalves and Maria Rodrigues Pita. This may bear on the Coito Pita name on Alfredo's side. The match is by surname only, and no record was checked.
 
@@ -33,7 +33,7 @@ The same section says Maria José Pita married, about 1736, Alferes Francisco do
 
 - **Noronha, title "Canhas":** descendants of Rui Pires de Canha, with Andradas. No tree link found.
 - **Noronha, title "Amil":** the Funchal family. One text reprinted in the Arquivo Histórico says a Manuel de Amil, son of Diogo Ferreira Ribeiro, married in Ponta do Sol without issue. He is not the tree's Manuel de Amil. No hit for "Barreto de Amil".
-- **Arquivo Histórico, list of infantry captains:** "Amaro de Abreu de Canha", Canhas, 1 September 1682. No link to the tree's [Amaro de Abreu](../../people/amaro-de-abreu-m1686.md) is shown.
+- **Arquivo Histórico, list of infantry captains:** "Amaro de Abreu de Canha", Canhas, 1 September 1682. No link to the tree's [Amaro de Abreu](../../tree/people/amaro-de-abreu-m1686.md) is shown.
 - **Azevedo's edition of Saudades da Terra:** searched for the surnames; nothing used.
 - **Archive finding aid IDD_49 (Clode papers):** lists João José Rodrigues de Oliveira's manuscript abstracts, including Ponta do Sol marriages 1566-1860 (Lv. 613), and his family volumes with Amil and Bragas titles. No scans were checked.
 

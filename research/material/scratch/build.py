@@ -1,6 +1,6 @@
 import pickle,os,re,json,hashlib,sqlite3,collections,shutil
 S='/private/tmp/claude-501/s/941281921152/scratchpad/'; os.chdir(S+'ft')
-R='/Users/carlossalazar/Code/familia-vieira/research/'
+R='~/Code/familia-vieira/research/'
 imgs,text,vault,key=pickle.load(open(S+'scanmap.pkl','rb')); do,desc,name,owner,nc=pickle.load(open(S+'scanmap2.pkl','rb')); u,hit,rest=pickle.load(open(S+'scan3.pkl','rb'))
 v5={v.rsplit('/',1)[-1]:v for v in vault if 'DISSEM' in v}
 md=lambda p:hashlib.md5(open(p,'rb').read()).hexdigest().upper()

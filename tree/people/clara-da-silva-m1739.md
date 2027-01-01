@@ -1,0 +1,36 @@
+---
+id: clara-da-silva-m1739
+name: Clara da Silva
+lines: []
+father: manuel-goncalves-balorinha-parent-m1739
+father_grade: Proven
+mother: maria-da-silva-parent-m1739
+mother_grade: Proven
+parent_records: [601795]
+weakest_link: Proven
+married: 1739
+marriage_place: Ponta do Sol
+spouse: manuel-da-costa-geraldes-m1739
+marriage_record: 601795
+marriage_grade: Proven
+reports: [sergio-luisana/luisana-gap]
+---
+
+# Clara da Silva
+
+## Parents
+
+- Father: [Manuel Gonçalves Balorinha](manuel-goncalves-balorinha-parent-m1739.md). **Proven**.
+- Mother: [Maria da Silva](maria-da-silva-parent-m1739.md). **Proven**.
+
+Records for this step: [601795](https://arquivo-abm.madeira.gov.pt/descriptions/601795).
+
+## Marriage
+
+- Spouse: [Manuel da Costa Geraldes](manuel-da-costa-geraldes-m1739.md)
+- Date and place: 25 April 1739, Ponta do Sol
+- Record: [601795](https://arquivo-abm.madeira.gov.pt/descriptions/601795). **Proven** as this person's marriage.
+
+## Child on this line
+
+- [António da Costa](antonio-da-costa-m1779.md)

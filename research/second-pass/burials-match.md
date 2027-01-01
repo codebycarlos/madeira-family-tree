@@ -17,7 +17,7 @@ Book [42934](https://arquivo-abm.madeira.gov.pt/descriptions/42934), no. 21, ima
 - Legitimate son of Manoel Coelho and Maria de Jesus, both born in Canhas.
 - Left six children. No will. Buried in the parish cemetery.
 
-Match to [jose-coelho-m1832](../../people/jose-coelho-m1832.md): **Probable**.
+Match to [jose-coelho-m1832](../../tree/people/jose-coelho-m1832.md): **Probable**.
 
 - For: wife's name; residence (the 1832 marriage, [167603](https://arquivo-abm.madeira.gov.pt/descriptions/167603), places his parents at Lombo dos Canhas); father's name; age (the 9 June 1810 baptism, [2431809](https://arquivo-abm.madeira.gov.pt/descriptions/2431809), gives 62).
 - Against: the mother is Maria de Jesus, while 167603 and the baptisms name Maria Vieira. A search of the index before 1840 found no baptism under a Manoel Coelho and Maria de Jesus couple, which suggests one woman under two names. This is not shown.

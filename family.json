@@ -1,6 +1,6 @@
 {
   "root_person": "carlos-vieira",
-  "extra_roots": ["fernandes-spinola-family"],
+  "extra_roots": ["sergio-andres-fernandes-vieira", "luisana-andreina-spinola-silva"],
   "skip_people": [],
   "harvest": [
     {"source": "canhas-baptism", "filters": {"filter.DescriptionLevel.In": "D", "filter.CompleteUnitId.Like": "PT/ABM/PPTS01/001*"}},

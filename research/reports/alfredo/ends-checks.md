@@ -110,4 +110,4 @@ These keep no more than the grade their finder gave:
 - The index-only entries with no scans: 603142, 603214, 603272, 603206 and 603087.
 - The Ponta do Pargo leads 263596 and 263703.
 
-All scan paths are under `/private/tmp/claude-501/s/941281921152/scratchpad/` or `/Users/carlossalazar/Code/familia-vieira/research/scans/`.
+All scan paths are under `/private/tmp/claude-501/s/941281921152/scratchpad/` or `~/Code/familia-vieira/research/scans/`.

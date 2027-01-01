@@ -8,7 +8,7 @@ Record: [170287](https://arquivo-abm.madeira.gov.pt/descriptions/170287), Februa
 
 - **Read:** the groom is son of a man written across the line break, followed by an abbreviated surname, "e de sua molher Isabel Henriquez".
 - **Father's name:** the second line begins "...mengues" or "...mingues", as in "Do|mingues". The abbreviation after it could be "Anes" or "Glz". Round 2 read "Gonçalves" with a query.
-- **Proposal:** father [domingos-enes-m1621](../../../people/domingos-enes-m1621.md), mother [isabel-henriques-m1621](../../../people/isabel-henriques-m1621.md). **Probable.**
+- **Proposal:** father [domingos-enes-m1621](../../../tree/people/domingos-enes-m1621.md), mother [isabel-henriques-m1621](../../../tree/people/isabel-henriques-m1621.md). **Probable.**
 - **For it:** they married in Canhas in 1621 ([170548](https://arquivo-abm.madeira.gov.pt/descriptions/170548)) and have daughters who married in 1646 and 1658. A title search of the archive for "Isabel Henriques Domingos" and "Coelho Henriques" showed no marriage of a Domingos Gonçalves with an Isabel Henriques.
 - **Against it:** the patronymic is not clear. The local index has a Baltazar Gonçalves x Isabel Henriques marriage, Ponta do Sol 1647 ([603244](https://arquivo-abm.madeira.gov.pt/descriptions/603244)). A son of that marriage would be 17 at most in 1665, and the first name does not look like Baltazar.
 
@@ -17,7 +17,7 @@ Record: [170287](https://arquivo-abm.madeira.gov.pt/descriptions/170287), Februa
 Same entry.
 
 - **Read:** "com Maria Pita filha de D.[...] Pita e de sua m|[olh]er Ines Roiz".
-- **Proposal:** father [diogo-fernandes-pita-m1641](../../../people/diogo-fernandes-pita-m1641.md), mother [ines-rodrigues-m1641](../../../people/ines-rodrigues-m1641.md). **Probable.**
+- **Proposal:** father [diogo-fernandes-pita-m1641](../../../tree/people/diogo-fernandes-pita-m1641.md), mother [ines-rodrigues-m1641](../../../tree/people/ines-rodrigues-m1641.md). **Probable.**
 - **For it:** they married in Canhas in January 1641 ([170161](https://arquivo-abm.madeira.gov.pt/descriptions/170161)), so the date fits. Round 2 suggested this couple but had not read "Ines".
 - **To make it Proven:** a second reading of "D[iog]o" and "Ines", or her baptism.
 

@@ -10,7 +10,7 @@ People: ana-rodrigues-parent-m1625, baltazar-fernandes-parent-m1612, diogo-de-po
 
 ## Tried
 
-The new angle was to look for siblings of the 1769 bride [Maria Rodrigues](../../../people/maria-rodrigues-m1769.md), whose marriage entry would name the same parents and perhaps grandparents. The bride and groom in a catalogue title give no parents, so only scans can show a sibling.
+The new angle was to look for siblings of the 1769 bride [Maria Rodrigues](../../../tree/people/maria-rodrigues-m1769.md), whose marriage entry would name the same parents and perhaps grandparents. The bride and groom in a catalogue title give no parents, so only scans can show a sibling.
 
 | Record | What the scan shows | Outcome |
 |---|---|---|

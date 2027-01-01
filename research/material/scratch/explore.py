@@ -1,5 +1,5 @@
 import re,json,pathlib,collections
-P=pathlib.Path('/Users/carlossalazar/Code/familia-vieira/visuals/tree.html').read_text()
+P=pathlib.Path('~/Code/familia-vieira/visuals/tree.html').read_text()
 D=json.loads(re.search(r'const DATA = (.*);\n',P)[1])
 people=D['people']
 print(len(people))

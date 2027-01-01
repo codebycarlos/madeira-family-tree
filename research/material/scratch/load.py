@@ -1,6 +1,6 @@
 import glob,re,os
 P={}
-for f in glob.glob('/Users/carlossalazar/Code/familia-vieira/people/*.md'):
+for f in glob.glob('~/Code/familia-vieira/people/*.md'):
     t=open(f).read(); parts=t.split('---')
     if not t.startswith('---'): continue
     d={}

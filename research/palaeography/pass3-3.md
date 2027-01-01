@@ -17,7 +17,7 @@
 
 - The word before "Glz" is a large looped capital with a small "o" above it, which fits "J.º" (João). The margin of the same page writes "J.º Glz" for the groom with a similar capital.
 - The second record is the list of marriages from before June 1598 in book 42120, f. 9, copied by Father Belchior Álvares, who also wrote 170520. It has "João Gonçalves com Catarina Francisca". I checked that line on `research/scans/42120/009.jpg`.
-- The list gives no parents or dates, so the match rests on the two names together. The [people page](../../people/maria-francisca-m1612.md) already grades him Probable.
+- The list gives no parents or dates, so the match rests on the two names together. The [people page](../../tree/people/maria-francisca-m1612.md) already grades him Probable.
 
 ## 170190
 

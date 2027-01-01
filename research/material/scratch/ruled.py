@@ -1,5 +1,5 @@
 import os,re
-R='/Users/carlossalazar/Code/familia-vieira/'; O=R+'ruled-out/'; os.makedirs(O,exist_ok=True)
+R='~/Code/familia-vieira/'; O=R+'ruled-out/'; os.makedirs(O,exist_ok=True)
 C='Canhas';P='Ponta do Sol'
 def parse(s):
     out=[]

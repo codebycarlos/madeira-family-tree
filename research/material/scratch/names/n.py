@@ -1,6 +1,6 @@
 import glob,re,collections as C,os
 P={}
-for f in glob.glob('/Users/carlossalazar/Code/familia-vieira/people/*.md'):
+for f in glob.glob('~/Code/familia-vieira/people/*.md'):
     t=open(f).read()
     if not t.startswith('---'): print('NOFM',f); continue
     h=t.split('---')[1]

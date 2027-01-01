@@ -1,5 +1,5 @@
 import re
-h=open('/Users/carlossalazar/Code/familia-vieira/visuals/tree.html').read()
+h=open('~/Code/familia-vieira/visuals/tree.html').read()
 def r(a,b):
     global h
     assert h.count(a)==1,(a,h.count(a)); h=h.replace(a,b)

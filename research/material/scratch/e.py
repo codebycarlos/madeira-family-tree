@@ -1,7 +1,7 @@
 import numpy as np
 from PIL import Image, ImageFilter
 from scipy import ndimage as nd
-im=Image.open('/Users/carlossalazar/Code/familia-vieira/research/scans/602546/0027.jpg').convert('RGB')
+im=Image.open('~/Code/familia-vieira/research/scans/602546/0027.jpg').convert('RGB')
 c=im.crop((40,60,860,480)); c=c.resize((c.width*3,c.height*3),Image.LANCZOS)
 a=np.asarray(c).astype(float)
 def st(x,lo=1,hi=99):

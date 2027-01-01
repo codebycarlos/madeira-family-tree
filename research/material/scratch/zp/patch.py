@@ -1,5 +1,5 @@
 import re
-s=open('/Users/carlossalazar/Code/familia-vieira/visuals/tree.html').read()
+s=open('~/Code/familia-vieira/visuals/tree.html').read()
 a=s.index('let k = 1, tx = 0'); b=s.index('const firsts = nodes')
 new=r'''
 let k = 1, tx = 0, ty = 0, frame = 0, anim = 0, minK = 0.02;

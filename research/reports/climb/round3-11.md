@@ -10,7 +10,7 @@
 
 ## Manuel Fernandes (m. 1699): who were his parents' couple?
 
-This bears on [Maria, surname unread](../../../people/maria-parent-m1699.md) and [Manuel Fernandes](../../../people/manuel-fernandes-parent-m1699.md). The 1699 entry (book 41777, file 35) names the groom's parents as Manuel Fernandes, with a byname, and Maria, surname probably Rodrigues (earlier rounds read it as Rodrigues and as Vieira). The byname looks like "...rrat..." and I cannot read it.
+This bears on [Maria, surname unread](../../../tree/people/maria-parent-m1699.md) and [Manuel Fernandes](../../../tree/people/manuel-fernandes-parent-m1699.md). The 1699 entry (book 41777, file 35) names the groom's parents as Manuel Fernandes, with a byname, and Maria, surname probably Rodrigues (earlier rounds read it as Rodrigues and as Vieira). The byname looks like "...rrat..." and I cannot read it.
 
 Three marriages could be theirs, so none is proposed:
 

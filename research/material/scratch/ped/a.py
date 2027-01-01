@@ -1,5 +1,5 @@
 import re,pathlib,collections,json
-R=pathlib.Path('/Users/carlossalazar/Code/familia-vieira/people')
+R=pathlib.Path('~/Code/familia-vieira/people')
 T={p.stem:p.read_text() for p in R.glob('*.md') if p.stem!='carlos-vieira'}
 M={k:dict(re.findall(r"^(\w+): *(.*)$",t.split('---')[1],re.M)) for k,t in T.items()}
 S={"Confirmed":4,"Proven":4,"Archive record":3,"Probable":2,"Possible":1}

@@ -1,0 +1,23 @@
+---
+id: manoel-carvalho-parent-m1799
+name: Manoel Carvalho
+lines: []
+father: unknown
+father_grade: none
+mother: unknown
+mother_grade: none
+parent_records: []
+weakest_link: Probable
+reports: [sergio-luisana/luisana/summary]
+---
+
+# Manoel Carvalho
+
+## Parents
+
+- Father: unknown.
+- Mother: unknown.
+
+## Child on this line
+
+- [José de Freitas Bettencourt](jose-de-freitas-bettencourt-m1799.md)

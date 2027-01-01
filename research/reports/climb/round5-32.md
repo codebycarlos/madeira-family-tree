@@ -33,7 +33,7 @@ Why it stays Possible:
 | isabel-rodrigues-parent-m1689 | mother Isabel de Ponte; father [unread] Rodrigues | Possible (depends on the row above) | 524460 |
 | (the Joseph Gonçalves above) | parents Cristóvão Gonçalves and Maria Giralda | Named in 524460; the tie to our line is Possible | 524460 |
 
-I would not add these to `people/` yet. This Isabel de Ponte is not shown to be [isabel-de-ponte-m1631](../../../people/isabel-de-ponte-m1631.md).
+I would not add these to `people/` yet. This Isabel de Ponte is not shown to be [isabel-de-ponte-m1631](../../../tree/people/isabel-de-ponte-m1631.md).
 
 ## Still to try
 

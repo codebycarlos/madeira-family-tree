@@ -2,7 +2,7 @@
 
 Everything found while tracing the family, including the searches that failed.
 
-**Before a new search**, check [people ruled out](../ruled-out/README.md) and [what has been searched](searched.md).
+**Before a new search**, check [people ruled out](../tree/ruled-out/README.md) and [what has been searched](searched.md).
 
 ## What is where
 
@@ -77,4 +77,4 @@ In a parish series, `/001` is baptisms, `/002` marriages and `/003` deaths.
 
 1. Look for a record that names the grandparents of João Coelho, born in 1833. The 1819 marriage of his parents is only Probable.
 2. Finish the unread pages of the Ponta do Sol baptism books 23990 and 44085. [r2-pita-bapt1](reports/r2-pita-bapt1.md) lists what was read.
-3. Check the leads under [Not established](../ruled-out/not-established.md), starting with those marked "not read".
+3. Check the leads under [Not established](../tree/ruled-out/not-established.md), starting with those marked "not read".

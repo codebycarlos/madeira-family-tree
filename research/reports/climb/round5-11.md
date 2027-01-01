@@ -25,7 +25,7 @@ Why the son and not the father (pedro-fernandes-portugues-m1610):
 - 170451 calls only the groom's father dead.
 - [170370](https://arquivo-abm.madeira.gov.pt/descriptions/170370) (1677) already calls the bride's father "Pedro Fernandes Português", dead, with wife Maria Fernandes. So the son used the byname, and Manuel would be a brother of that bride, Maria do Rosário.
 
-If accepted, the line continues through pages already in the tree: [pedro-fernandes-m1643](../../../people/pedro-fernandes-m1643.md) has Proven parents.
+If accepted, the line continues through pages already in the tree: [pedro-fernandes-m1643](../../../tree/people/pedro-fernandes-m1643.md) has Proven parents.
 
 **To make it Proven:** find Manuel's baptism in Canhas book 42092. Images 81 to 169 (about 1652 to 1667) have not been read. Images 30 to 80 (1644 to 1652) were read for other families, so check them again for a son of Pedro Fernandes. A larger image of 170451 would settle the mother's name.
 
