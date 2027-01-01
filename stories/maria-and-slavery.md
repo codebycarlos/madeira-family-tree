@@ -1,5 +1,10 @@
 # Maria and slavery
 
+**Who this is**
+
+- Maria: 9th great-grandmother of Sergio, Carlos and Claudia, through both of Sergio's parents.
+- Manuel de Amil, her son: their 8th great-grandfather.
+
 [Maria](../tree/people/maria-mother-of-manuel-de-amil.md) was an enslaved woman in Madeira in the 1600s. She is a direct ancestor of Augusta Vieira Chá-Chá.
 
 ## What the records say

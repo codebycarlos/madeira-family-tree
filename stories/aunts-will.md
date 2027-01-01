@@ -1,10 +1,15 @@
 # An aunt's will leaves a plot to Maria
 
-Catarina de Ponte, a widow of Canhas, made her will in 1736. She could not read or write. 
+**Who this is**
+
+- Maria de Ponte and Manuel: probably the couple who are 7th great-grandparents of Sergio, Carlos and Claudia, on Sergio's mum's side (Júlio's).
+- Catarina: Maria's aunt, not a direct ancestor.
+
+Catarina de Ponte, a widow of Canhas, made her will in 1736. She could not read or write.
 
 She left the house she lived in to the parish church, as a home for its vicars. To "her niece Maria, married to Manuel Vieira das Cruzes", she left a quarter of a small plot by the Borralha. In 1756 Manuel Vieira da Luz asked the court about a ground rent charged on property that had been Catarina's.
 
-This is very likely Maria de Ponte and her husband Manuel, Augusta's great-great-great-great-great-grandparents (5 greats). The names fit, and Manuel's father was called "das Cruzes". Catarina is not a direct ancestor, and "niece" may be a loose word for a more distant relative.
+This is very likely Maria de Ponte and her husband Manuel. The names fit, and Manuel's father was called "das Cruzes". Catarina is not a direct ancestor, and "niece" may be a loose word for a more distant relative.
 
 **Catalogue text only:** [the will and chapel](https://arquivo-abm.madeira.gov.pt/descriptions/2920272) and [the rent papers](https://arquivo-abm.madeira.gov.pt/descriptions/2920275).
 

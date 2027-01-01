@@ -1,5 +1,12 @@
 # Emigration
 
+**Who this is**
+
+- Antónia Pita: great-grandmother of Sergio, Carlos and Claudia. João was her brother.
+- Paulino: brother of their 3rd great-grandfather João Vieira Chá-chá.
+- José Coelho (1883): brother of their 3rd great-grandmother Isabel da Silva.
+- Raimunda: widow of a man who was probably a brother of their 3rd great-grandmother Maria de Jesus.
+
 The family's records show people leaving Madeira for Brazil, California and Venezuela. Most of what follows comes from passport files and margin notes in the archive catalogue.
 
 ## Venezuela

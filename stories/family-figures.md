@@ -1,6 +1,10 @@
 # Family figures
 
-Record numbers open at `https://arquivo-abm.madeira.gov.pt/descriptions/NUMBER`. These figures come from the [person pages](../tree/people/), the [reports](../research/reports/) and the archive's catalogue notes. No scans were reread for this page. Many links are only Probable.
+**Who this is**
+
+- Figures for the whole tree, not one line. The Coelho, Pita and Chá-chá people named below are on Augusta's side: Sergio, Carlos and Claudia's.
+
+Record links go to the Madeira archive. These figures come from the [person pages](../tree/people/), the [reports](../research/reports/) and the archive's catalogue notes. No scans were reread for this page. Many links are only Probable.
 
 ## Lives
 

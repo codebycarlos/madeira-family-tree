@@ -1,16 +1,21 @@
 # The tailor who was sued for debt
 
+**Who this is**
+
+- Manuel José Garcês, the tailor: 6th great-grandfather of Sergio, Carlos and Claudia, through both of Sergio's parents.
+- Francisca and Vicente: their 5th great-grandparents.
+
 Manuel José Garcês was a tailor in Canhas. He borrowed money at interest from a religious brotherhood in Funchal, on a loan deed with a mortgage dated January 1774. The brotherhood sued him for 71$469 réis, legal fees included, and his property was seized.
 
 He died during the case, which carried on against his widow, Maria da Silva. In 1783 his unmarried brother António, a farmer of about 45, gave evidence.
 
-He is Augusta's great-great-great-great-grandfather (4 greats). The names, parish and wife match his 1763 marriage.
+The man in the case matches our Manuel: the names, parish and wife match his 1763 marriage.
 
 **Catalogue text only:** [1043848](https://arquivo-abm.madeira.gov.pt/descriptions/1043848).
 
-His daughter Francisca married her relative Vicente Gonçalves Pita in 1802, with a church dispensation. 
+His daughter Francisca married her relative Vicente Gonçalves Pita in 1802, with a church dispensation.
 
-One witness was a landowner, the Morgado Ayres de Ornellas Linhares, who signed with a flourish. The other signed with a cross. Francisca and Vicente are Augusta's great-great-great-grandparents (3 greats). **Scan read:** [168412](https://arquivo-abm.madeira.gov.pt/descriptions/168412).
+One witness was a landowner, the Morgado Ayres de Ornellas Linhares, who signed with a flourish. The other signed with a cross. **Scan read:** [168412](https://arquivo-abm.madeira.gov.pt/descriptions/168412).
 
 ## Debt and the courts
 

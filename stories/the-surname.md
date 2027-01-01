@@ -1,5 +1,10 @@
 # The surname Chá-Chá
 
+**Who this is**
+
+- Francisco Vieira (married 1797): 5th great-grandfather of Sergio, Carlos and Claudia, through both of Sergio's parents.
+- João Vieira Chá-chá (born 1829): their 3rd great-grandfather, on Sergio's mum's side (Júlio's).
+
 Chá-Chá began as a byname added to Vieira. The records spell it Xáxá, Cháchá and Chá-chá.
 
 ## When it appears

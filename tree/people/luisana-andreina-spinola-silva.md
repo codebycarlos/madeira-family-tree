@@ -29,3 +29,4 @@ reports: [sergio-luisana/sergio/summary, sergio-luisana/luisana/summary]
 ## Notes
 
 - May be living, so this page holds only the name, family links and marriage.
+- Sister: Oriana Elisabeth Spinola Silva, born 1989 in Maiquetía. Confirmed by the family; her 1989 baptism names the same parents ([report](../../research/reports/sources/venezuela-4.md)).

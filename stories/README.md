@@ -1,15 +1,13 @@
 # Stories
 
-Record numbers open at `https://arquivo-abm.madeira.gov.pt/descriptions/NUMBER`.
-
-## Start here
+## Start here: the whole family
 
 - [Leaving Madeira](emigration.md)
 - [The surname Chá-Chá](the-surname.md)
 - [Maria, an enslaved ancestor](maria-and-slavery.md)
 - [Family figures](family-figures.md)
 
-## The Vieira Chá-chá line: proven direct ancestors
+## Sergio, Carlos and Claudia's ancestors (Augusta's side)
 
 - [The tailor who was sued for debt](tailor-sued-for-debt.md)
 - [An aunt's will leaves a plot to Maria](aunts-will.md)
@@ -23,7 +21,7 @@ Record numbers open at `https://arquivo-abm.madeira.gov.pt/descriptions/NUMBER`.
 - [A cousin marriage, and perhaps a judge](cousin-marriage-and-a-judge.md)
 - [A young widow](a-young-widow.md)
 
-## The Vieira Alves line
+## Carlos and Claudia's only (Alfredo's side)
 
 - [The eleventh child](the-eleventh-child.md)
 - [Born in Demerara](born-in-demerara.md)
@@ -33,3 +31,7 @@ Record numbers open at `https://arquivo-abm.madeira.gov.pt/descriptions/NUMBER`.
 - [A promise to marry](a-promise-to-marry.md)
 - [To Hawaii with a new baby](to-hawaii-with-a-new-baby.md)
 - [A sudden death](a-sudden-death.md)
+
+## Luisana's
+
+No stories yet. The people in the stories above are not on Luisana's side of the tree.
