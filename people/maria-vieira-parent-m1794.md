@@ -1,0 +1,25 @@
+---
+id: maria-vieira-parent-m1794
+name: Maria Vieira
+lines: []
+father: unknown
+father_grade: none
+mother: unknown
+mother_grade: none
+parent_records: [168244]
+weakest_link: Archive record
+reports: [fernandes-spinola/sergio/summary]
+---
+
+# Maria Vieira
+
+## Parents
+
+- Father: unknown.
+- Mother: unknown.
+
+Named in [168244](https://arquivo-abm.madeira.gov.pt/descriptions/168244).
+
+## Child on the line to the family
+
+- [Ana Pita](ana-pita-m1794.md)

@@ -1,0 +1,8 @@
+# Family-history climb, Canhas (Madeira)
+Goal: extend ONE ancestral line as far back as the records prove, plus siblings of each direct ancestor. All subjects are long dead; skip anyone possibly living.
+
+Data (local, instant): `./q.py term term [--src=canhas-baptism|canhas-marriage|passport|"civil Chá-chá"]` searches 15,500 Canhas parish entries (marriages 1592-1843 and 1860-1911; baptisms 1810-36 and 1860-1911; no books 1837-59). Accent-insensitive, pitta=pita. records.db is SQLite (table r: id,ref,date,title,notes,book,images,src) for your own queries. Names are inconsistent: try variants (da Silva de Gaspar, Vieyra, nickname absent, Cruz/Vera Cruz).
+Scans: `./img.py ID` saves an entry's pages to ./img/; read them with the Read tool (handwriting; entry may be on page 2; crop/upscale with `sips` if needed). Fetch only through img.py, one at a time. Entries without images (baptisms 1810-36): note the book folio; images of the parent book may be found through https://arquivo-abm.madeira.gov.pt/api/descriptions/{ID} (field Parent), 6s between requests.
+Method: marriage entries are the backbone; they often name both couples' parents. Find couple's marriage, read the scan, take parents, search their marriage 15-40 years earlier, repeat.
+Grade every link: PROVEN (scan read, parents named, no rival fits), PROBABLE (scan read but rival or unclear word), POSSIBLE (title match only). Never climb past a POSSIBLE. List rivals you rejected. Never invent a reading; write [illegible].
+No browser tools. No accounts, forms, messages. Write your result to result-<line>.md in this folder and return it: a generation-by-generation list with grade, entry ID and URL https://arquivo-abm.madeira.gov.pt/descriptions/ID. Under 500 words.

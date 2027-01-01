@@ -1,0 +1,25 @@
+# Audit of "Proven" parent links, part 18
+
+Links are the lines of `links.tsv` where the line number (from 0) mod 30 is 18. Images are in
+`research/scans/` (`scans/`) or `/private/tmp/claude-501/s/941281921152/scratchpad/audit/18/`
+(`audit/`). Rival checks used the offline index only and were not exhaustive.
+
+Counts: holds (scan read) 15, doubtful 0, wrong 0, not checked 0.
+
+| # | Child -> parent | Verdict | Record | Image | What I saw |
+|---|---|---|---|---|---|
+| 18 | joao-coelho-da-vera-cruz-1833 -> mother ana-pita-m1819 | holds (scan read) | 166402; 167982 (end of entry under 167983); death in book 42928 | audit/166402-1.jpg, audit/167983-1.jpg, scans/42928/0025.jpg and 0026.jpg | The 1865 groom, 32, is son of João Coelho da Vera Cruz and Anna Pitta. The 1864 death of Anna Pitta, 65, his widow, names her father Caetano Vieira, which picks the 1819 bride and rules out the 1818 and 1820 couples of the same names. It gives her mother as Maria Vieira, where 1819 has Maria Fernandes. The son's page still says which marriage is only Probable; that note predates this death entry. The baptism 2434855 was not reread. |
+| 48 | barbara-goncalves-m1797 -> father joao-rodrigues-castanho-m1773 | holds (scan read) | 168332 | audit/168332-1.jpg | 23 Oct 1797, Canhas: Barbara Gonçalves, daughter of João Rodrigues Castanho and Antonia Gonçalves. |
+| 78 | sebastiana-pita-m1787 -> father sebastiao-vieira-da-costa-m1763 | holds (scan read) | 169166, 168688; baptism in book 48627 | audit/169166-1.jpg, audit/168688-1.jpg, scans/48627/0481.jpg and 0482.jpg | 1787: daughter of Sebastião Vieira (no "da Costa") and Antonia Pitta. Baptism 5 Feb 1764: born 1 Feb, father Sebastião Vieira already dead, mother Antonia dos Santos Pitta. This fits the July 1763 marriage. The page cites images 0480 and 0481, but the entry starts at the foot of 0481 and ends on 0482. |
+| 108 | francisco-fernandes-m1751 -> father alvaro-fernandes-m1718 | holds (scan read) | 169458 | audit/169458-1.jpg | 1751: Francisco Fernandes, son of Alvaro Fernandes and Maria Gomes; paternal grandparents Manoel Fernandes and Angela Rodrigues. |
+| 138 | isabel-da-silva-m1730 -> mother maria-rodrigues-m1694 | holds (scan read) | 169952 (scan under 169959) | audit/169959-1.jpg | 1 Aug 1730: Izabel da Sylva, daughter of Antonio da Sylva de Ponte and Maria Rodrigues. The image under 169952 is the wrong page. |
+| 168 | maria-vieira-m1744 -> mother isabel-rodrigues-m1716-2 | holds (scan read) | 169321 | audit/169321-1.jpg | 15 Nov 1744: daughter of Manoel Vieira and Izabel Rodrigues; maternal grandparents Manoel Fernandes Coelho and Maria de Santiago, matching the 1716 couple. |
+| 198 | manuel-gomes-da-silva-m1715 -> mother catarina-da-silva-parent-m1715 | holds (scan read) | 169766 (book 41777) | scans/41777/0104.jpg | Aug 1715: Manoel Gomes da Sylva, son of Manoel Gomes "da Loxa" (byname unclear) and Catarina da Sylva. Which Catarina she is remains a separate question, graded Probable on her page. |
+| 228 | maria-rodrigues-parent-m1734 -> mother maria-goncalves-grandparent-m1734-2 | holds (scan read) | 170033 (scan under 170036) | audit/170036-1.jpg | 13 May 1734: the groom is son of João Rodrigues Castanho and Maria Rodrigues; maternal grandparents Francisco Gonçalves Delgado and Maria Gonçalves. |
+| 258 | isabel-vieira-m1704 -> mother ana-da-silva-m1674 | holds (scan read) | 169644 (book 41777) | scans/41777/0055.jpg | 1704: Izabel Vieira, daughter of Ignacio de Gouveia and Anna da Sylva. The month looks like January ("Janeiro"), while the page says 28 February; check by eye. |
+| 288 | maria-vieira-m1682 -> father joao-henriques-m1659 | holds (scan read) | 170396 | scans/170396/image-1.jpg | 19 Jan 1682: Maria Vieira, daughter of João Henriques and Maria Vieira (dead). |
+| 318 | pedro-da-silva-de-ponte-m1700 -> father antonio-correia-m1657 | holds (scan read) | 169595 (book 41777) | scans/41777/0038.jpg | 1700: Pedro da Silva, son of Antonio Correa (dead) and Maria de Ponte. |
+| 348 | isabel-da-luz-m1668 -> mother maria-rodrigues-m1643 | holds (scan read) | 170304 | scans/170304/image-1.jpg | 1 Dec 1668: Izabel da Luz, daughter of Francisco de Florença and Maria Rodrigues. |
+| 378 | alvaro-gomes-parent-m1665 -> father manuel-gomes-m1612 | holds (scan read) | 230057 (book 42661) | audit/42661-i104.jpg | 14 May 1641, Madalena do Mar: Alvaro Gomes, son of Manoel Gomes and Apollonia Fernandes, parishioners of N.S. da Piedade (Canhas). |
+| 408 | francisco-rodrigues-jardim-m1642 -> mother maria-goncalves-da-madalena-parent-m1642 | holds (scan read) | 170163 | scans/170163/PT-ABM-PPTS01-2-477_003.jpg | Jan 1642: son of Domingos Gonçalves Teixeira and Maria Gonçalves, of Madalena. |
+| 438 | antonio-pita-m1638 -> father antonio-fernandes-m1609 | holds (scan read) | 603179 (book 48721) | audit/48721-113.jpg, audit/48721-113v.jpg | 24 Apr 1638, Ponta do Sol: Antonio Pitta, son of Antonio Fernandes and Mecia Fernandes. The entry starts at the foot of f. 113 and ends on f. 113v. The record itself has no image. |

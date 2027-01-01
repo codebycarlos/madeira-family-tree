@@ -1,0 +1,33 @@
+---
+id: branca-luis-parent-m1598
+name: Branca Luís
+lines: [chacha]
+spouse: gontarde-enes-parent-m1598
+father: unknown
+father_grade: none
+mother: unknown
+mother_grade: none
+parent_records: []
+weakest_link: Probable
+reports: [r2-folios, climb/round6-1]
+---
+
+# Branca Luís
+
+## Parents
+
+- Father: not known.
+- Mother: not known.
+
+## Marriage
+
+- Spouse: [Gontarde Enes](gontarde-enes-parent-m1598.md)
+- No marriage entry has been identified.
+
+## Child on the line to Augusta
+
+- [António Enes](antonio-enes-m1598.md)
+
+## Notes
+
+- Lead, not a link: the 1568 bride of Gontarde Anes ([602742](https://arquivo-abm.madeira.gov.pt/descriptions/602742)) is a daughter of António Pires. The catalogue calls her Catarina Luís, and her mother's name is not read.

@@ -1,0 +1,15 @@
+{
+  "root_person": "carlos-vieira",
+  "extra_roots": ["fernandes-spinola-family"],
+  "skip_people": [],
+  "harvest": [
+    {"source": "canhas-baptism", "filters": {"filter.DescriptionLevel.In": "D", "filter.CompleteUnitId.Like": "PT/ABM/PPTS01/001*"}},
+    {"source": "canhas-marriage", "filters": {"filter.DescriptionLevel.In": "D", "filter.CompleteUnitId.Like": "PT/ABM/PPTS01/002*"}},
+    {"source": "canhas-death", "filters": {"filter.DescriptionLevel.In": "D", "filter.CompleteUnitId.Like": "PT/ABM/PPTS01/003*"}},
+    {"source": "passport", "filters": {"filter.CompleteUnitId.Like": "PT/ABM/GCFUN/003*", "filter.*.ContainsAllWords": "Canhas"}},
+    {"source": "civil Chá-chá", "filters": {"filter.DescriptionLevel.In": "D", "filter.CompleteUnitId.Like": "PT/ABM/CRCPTS*", "filter.*.ContainsAllWords": "Chá-chá", "filter.UnitDateInitial.LessThan": "1940"}},
+    {"source": "civil Coelho da Vera Cruz", "filters": {"filter.DescriptionLevel.In": "D", "filter.CompleteUnitId.Like": "PT/ABM/CRCPTS*", "filter.*.ContainsAllWords": "Coelho da Vera Cruz", "filter.UnitDateInitial.LessThan": "1940"}},
+    {"source": "civil Vieira da Luz", "filters": {"filter.DescriptionLevel.In": "D", "filter.CompleteUnitId.Like": "PT/ABM/CRCPTS*", "filter.*.ContainsAllWords": "Vieira da Luz", "filter.UnitDateInitial.LessThan": "1940"}},
+    {"source": "civil Silva Gaspar", "filters": {"filter.DescriptionLevel.In": "D", "filter.CompleteUnitId.Like": "PT/ABM/CRCPTS*", "filter.*.ContainsAllWords": "Silva Gaspar", "filter.UnitDateInitial.LessThan": "1940"}}
+  ]
+}

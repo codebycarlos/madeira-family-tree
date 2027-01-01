@@ -1,0 +1,21 @@
+# Audit part 27: "Proven" parent links
+
+Images are in the session scratchpad, `audit/27/`.
+
+| Link | Verdict | Record | Image | What I saw |
+|---|---|---|---|---|
+| maria-da-silva-m1828, father vicente-goncalves-pita-m1802 | holds (scan read) | 167501 | 167501.jpg | 28 May 1828, Canhas. Manoel Vieira marries Maria da Silva, daughter of Vicente Gonsalves Pitta and Francisca da Silva. |
+| maria-de-jesus-vieira-m1793, mother ana-quiteria-da-silva-m1766 | holds (scan read) | 169280 | 169280.jpg, 169280-b.jpg | 15 January 1793, Canhas. Daughter of Antonio Vieira da Luz and Anna Quiteria da Silva (names on the second page). |
+| manuel-jose-garces-m1763, mother isabel-da-silva-m1730 | holds (scan read) | 168682 | 168682.jpg | 14 May 1763, Canhas. Son of Manoel Joseph Gracês and Isabel da Sylva. |
+| maria-dos-santos-m1754, mother isabel-rodrigues-m1716 | holds (scan read) | 168543 | 168543.jpg | 10 June 1754. Daughter of Manoel da Sylva de Pedra Molle and Isabel Rodrigues (dead); all four grandparents named and they match. |
+| francisco-nunes-da-costa-m1738, father manuel-rodrigues-parent-m1738 | holds (scan read) | 197863 | 197863.jpg | 11 August, Estreito. Francisco Nunes da Costa, widower, son of Manoel Roiz and Maria da Ascensão. The third digit of the year is hard to tell (1728 or 1738). |
+| domingos-goncalves-m1722, father manuel-goncalves-alho-m1697-isabel | holds (scan read) | 169838, 168562 | 169838.jpg, 168562.jpg | The 1722 entry is faint. The 9 February 1755 marriage of the daughter, Antónia Maria, clearly names the paternal grandparents Manoel Gonçalves Alho and Isabel Rodrigues. Other men of that name married other women. |
+| manuel-da-silva-de-pedra-mole-m1716, mother beatriz-rodrigues-m1689 | holds (scan read) | 169774, 168543 | 169774-41777-0107.jpg | July 1716 (day 12 or 17). Son of Manoel da Sylva and Breatis Roiz. 168543 (1754) says the same. The image attached to 169774 shows 1715 entries, the wrong page. |
+| maria-rodrigues-m1694, father francisco-rodrigues-parent-m1694 | doubtful | 169518 | 169522-1.jpg | 26 April 1694: the bride is daughter of Francisco Rodrigues and Maria Rodrigues, as claimed. But this page's person is the mother of Isabel da Silva, and her identity with this bride is only Probable (the groom has no "de Ponte"). The husband's page grades his parents Probable for that reason; hers says Proven. Both of her parent links should be Probable. |
+| maria-de-ponte-m1705, father manuel-de-ponte-m1678 | holds (scan read) | 169664 | 169664-0062.jpg | 21 September 1705, book 41777 f. 30. Daughter of Manoel de Ponte and Magdalena Gonçalves. The image attached to 169664 (169664-1.jpg) is the wrong page. Side point, not this link: the "Probable" baptism of 5 February 1679 is under four months after the parents' wedding of 17 October 1678 (father a widower). Recheck that baptism. |
+| manuel-fernandes-m1667, father baltasar-fernandes-parent-m1667 | holds (scan read) | 170298 | 170298.jpg | November 1667, Canhas. Manoel Fernandes, son of Balthezar Fernandes and Anna Gonçalves, marries Angela Roiz. |
+| maria-goncalves-m1677, father joao-goncalves-m1650 | holds (scan read) | 170368 | 170368.jpg | 5 July 1677. Daughter of João Gonçalves and Isabel Gomes. The catalogue has one marriage of that couple (170202, 1650). |
+| ana-marques-m1651, mother pereira-parent-m1651 | holds (scan read) | 198957 | 198957.jpg | August 1651, Estreito. Anna Marques, daughter of Balthasar Gomes and Barbora Pereira. The doubt whether she is Gaspar Gomes's mother is already graded Probable on his page. |
+| manuel-dias-madeira-m1654, father manuel-dias-parent-m1654 | holds (scan read) | 170224 | 170224.jpg, 491653-1.jpg | 26 April 1654. Son of Manoel Dias and Maria Roiz, of Ponta do Sol. Caveat: no entry read shows that this father is the 1625 Funchal groom (491653), although that marriage is graded Proven on his page. |
+| diogo-fernandes-pita-m1616, mother maria-afonso-m1571 | holds (scan read) | 603056 | 603056-075.jpg, 603056-c.jpg | 1616, book 48721 f. 75, badly stained. "Diogo Fernandes Pita, son of Antonio Pita and Maria Afonso, dead" can be read. |
+| dinis-pires-grandparent-m1656, mother margarida-rodrigues-parent-m1586 | holds (scan read) | 403272, 403260 | 403272-1.jpg, 403260-1.jpg | 4 August 1586 and January 1584. Denis Pires, son of Bastiam Pires and Margayda Rodriguez, in both. |

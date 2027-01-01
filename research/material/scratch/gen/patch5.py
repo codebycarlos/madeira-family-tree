@@ -1,0 +1,18 @@
+s=open('gen.py').read()
+def r(a,b):
+    global s
+    assert s.count(a)==1,(s.count(a),a); s=s.replace(a,b)
+r("CS='r2-castanho'","MD='r2-madalena',PB='r2-pds-bapt',CS='r2-castanho'")
+r("'1734-04-12'","'1734-10-12'")
+r("'Beatriz Rodrigues',('[unclear] Rodrigues','Maria Rodrigues','B'),'SC FO')","""'Beatriz Rodrigues',('=1653','B'),'SC FO PB')
+C('1653','1653-10-13',PS,'602471','B','Baltasar Rodrigues',('=1615','B'),'Maria Rodrigues',('=1609f','B'),'PB')
+C('1615','1615',PS,'603051','B','Pedro Gonçalves',None,'Clara Martins',None,'PB')
+C('1609f','1609-11-25',PS,'603004','B','Francisco Rodrigues',('=1574','B'),'Beatriz Correia',('Pascoal Vaz','Maria Correia','B'),'PB')
+C('1574','1574-10-10',PS,'602786','B','Pedro Afonso',('Afonso [Pires or Fernandes]','[unclear] Fernandes','B'),'Beatriz Rodrigues',('João Rodrigues da [Corujeira?]','Maria Fernandes','B'),'PB')""")
+r("add('1604bwm','Afonso de Azeredo'","""N('1689w','Her baptism is Probably that of 16 August 1661 in Ponta do Sol (book 44101, f. 99). It names the same parents.')
+N('1615h','The 1615 entry is badly stained and his parents cannot be followed.')
+N('1574h','The marriage was 35 years before the son\\'s. His father\\'s surname is abbreviated and his mother\\'s first name is unclear.')
+N('1734fh','An earlier report gave the date as 12 April. A later one reads October, which fits the order of the page.')
+N('1686aw','The 1734 marriage of her granddaughter says that this grandmother came from Calheta, which fits.')
+add('1604bwm','Afonso de Azeredo'""")
+open('gen.py','w').write(s)

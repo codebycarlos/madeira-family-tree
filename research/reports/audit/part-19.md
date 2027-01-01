@@ -1,0 +1,23 @@
+# Audit of Proven links, part 19
+
+Each link was checked against the scan and against `research/records.db` titles for a same-named rival. All 15 hold.
+
+| Link | Verdict | Record | Image | What the scan says |
+|---|---|---|---|---|
+| maria-de-jesus-m1865, father francisco-vieira-da-luz-m1832 | holds (scan read) | 166402 | `audit/19/166402-1.jpg`, `-2.jpg` | 19 Feb 1865, Canhas: Maria de Jesus, 28, daughter of Francisco Vieira da Luz and Anna de Jesus. |
+| barbara-goncalves-m1797, mother antonia-goncalves-m1773 | holds (scan read) | 168332, 168862 | `audit/19/168332-1.jpg`, `168862-1.jpg` | 23 Oct 1797: daughter of João Rodrigues Castanho and Antonia Goncalves. 23 Feb 1773: their marriage. One such couple indexed. |
+| sebastiana-pita-m1787, mother antonia-dos-santos-pita-m1763 | holds (scan read) | 169166, book 48627 | `audit/19/169166-1.jpg`, `0481.jpg`, `0482.jpg` | 25 Oct 1787: daughter of Sebastião Vieira and Antonia Pitta, Lombo da Piedade. Baptised 5 Feb 1764 (born 1 Feb), daughter of Sebastião (surname faint), dead, and Antonia dos Santos Pitta, same place. |
+| francisco-fernandes-m1751, mother maria-gomes-m1718 | holds (scan read) | 169458, 169788 | `audit/19/169458-1.jpg`, `41777-0116.jpg` | 1751: son of Álvaro Fernandes and Maria Gomes, grandparents named. 27 Jun 1718: Maria Gomes of Ponta do Sol marries Álvaro Fernandes, whose parents match. The image served under 169788 is the wrong page. |
+| manuel-fernandes-alfaiate-m1730, father manuel-fernandes-m1699 | holds (scan read) | 169945, 169861, 169583 | `audit/19/41777-0186.jpg`, `41777-149.jpg`, `41777-0035.jpg` | 6 Feb 1730 and 8 May 1724: son of Manuel Fernandes, tailor, and Isabel Fernandes. The 1699 entry names no trade that I could read, so the tie to that couple rests on it being the only one indexed. |
+| manuel-goncalves-m1723, father manuel-goncalves-alho-m1697-francisca | holds (scan read) | 169847 | `ft/img/b41777-0142.jpg` | 15 May 1723: son of Manuel Gonçalves Alho, of Várzea, and Francisca Fernandes. |
+| joao-pereira-m1730, father domingos-pereira-m1686 | holds (scan read) | 169946, 170427 | `audit/19/41777-0186.jpg`, `170427-1.jpg` | 13 Feb 1730: João Pereira, widower, son of Domingos Pereira Cardoso and Maria Gomes. 1686: Domingos Pereira marries Maria Gomes; the entry has no Cardoso. The mother stays open (1672 first wife of the same name, per the climb reports, not re-read). The image served under 169946 is the wrong page. |
+| manuel-vieira-m1700, father antonio-vieira-m1671 | holds (scan read) | 170033, 169593 | `audit/11/170036-1.jpg`, `audit/19/41777-0038.jpg` | 15 May 1734: Isabel Vieira, daughter of Manuel Vieira and Maria Rodrigues Loreto, paternal grandparents António Vieira and Maria da Silva. 1700: Manuel Vieira, son of that couple, marries Maria Rodrigues. The image served under 170033 is the wrong page. |
+| manuel-vieira-henriques-m1715, father francisco-vieira-m1658 | holds (scan read) | 169765 | `audit/19/41777-0103.jpg` | 18 Aug 1715: son of Francisco Vieira and Isabel Henriques (dead). One such couple indexed (1658). The groom would be 31 or more if she was born about 1640; possible. |
+| maria-vieira-m1682, mother maria-vieira-m1659 | holds (scan read) | 170396 | `audit/19/170396-1.jpg` | 19 Jan 1682: daughter of João Henriques and Maria Vieira (dead). |
+| pedro-da-silva-de-ponte-m1700, mother maria-de-ponte-da-silva-m1657 | holds (scan read) | 169595, 169669 | `audit/19/41777-0038.jpg`, `41777-0063.jpg` | 21 Oct 1700: son of António Correia (dead) and Maria de Ponte. 10 Nov 1705: Simão da Silva, son of the same pair. |
+| bartolomeu-or-domingos-ferreira-de-azevedo-parent-m1705, father francisco-dias-parent-m1673 | holds (scan read) | 170335 | `audit/19/170335-1.jpg` | 9 Jan 1673: groom Francisco (second name abbreviated) Henriques, son of Francisco Dias (dead; first name faint) and Beatriz de Azeredo. |
+| alvaro-gomes-parent-m1665, mother apolonia-fernandes-m1612 | holds (scan read) | 230057 | `audit/19/b42661-104.jpg`, `170517-1.jpg` | 14 May 1641: Álvaro Gomes, son of Manuel Gomes and Apolónia Fernandes, of Piedade. The 1612 marriage of that couple is on file. |
+| manuel-de-ponte-m1645, father manuel-de-ponte-m1619 | holds (scan read) | 170178 | `audit/19/170178-1.jpg` | 2 Jul 1645: son of Manuel de Ponte and Isabel Rodrigues (heavy bleed-through, names legible). |
+| antonio-pita-m1638, mother mecia-fernandes-m1609 | holds (scan read) | 603179 | `audit/19/48721-113.jpg`, `48721-113v.jpg` | 24 Apr 1638: António Pita, son of António Fernandes (dead) and Mécia Fernandes, marries Madalena Rodrigues. |
+
+Image paths are under the session scratchpad, `/private/tmp/claude-501/s/941281921152/scratchpad/`, except `41777-149.jpg`, which sits at its top level.

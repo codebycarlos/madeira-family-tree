@@ -1,0 +1,71 @@
+== filter.CompleteUnitId.Like=PT/ABM/PPTS01/001*&filter.DescriptionLevel.In=DC 70
+42081 PT/ABM/PPTS01/001/00001 DC 1593-01-13 1639-11-24 Livro 1.º de registo de baptismos dos Canhas ([1593]/[1639]) | D2/B1/E7/PC/478 True Atente-se: f. 3-3 v.º - contêm 
+42120 PT/ABM/PPTS01/001/00002 DC 1622-09-08 1622-09-08 Livro 1.º misto de registo de baptismos dos Canhas do ano de 1622 | D2/B1/E7/PC/476 True Atente-se: f. 1-50 v.º - c
+42092 PT/ABM/PPTS01/001/00003 DC 1639-12-04 1680-12-01 Livro 2.º de registo de baptismos dos Canhas (1639/1680) | D2/B1/E7/PC/479 True Atente-se: f. 10 - contém um regist
+42119 PT/ABM/PPTS01/001/00004 DC 1680-12-16 1751-06-02 Livro 3.º de registo de baptismos dos Canhas (1680/1708) | D2/B1/E7/PC/480 True Atente-se: entre as f. 20 e 21 fora
+31555 PT/ABM/PPTS01/001/00005 DC 1708-02-14 1725-03-15 Livro 4.º de registo de baptismos dos Canhas (1708/1725) | D2/B1/E7/PC/481 True Atente-se: f. 65 v.º - contém um re
+41111 PT/ABM/PPTS01/001/00006 DC 1725-03-17 1743-02-26 Livro 5.º de registo de baptismos dos Canhas (1725/1743) | D2/B1/E7/PC/482 True Atente-se: f. 52, 106, 108 - contêm
+42296 PT/ABM/PPTS01/001/00007 DC 1743-03-11 1751-06-16 Livro 6.º de registo de baptismos dos Canhas (1743/1751) | D2/B1/E7/PC/483 True Atente-se: f. 3 v.º, 85 v.º, 142  -
+48627 PT/ABM/PPTS01/001/00008 DC 1751-06-25 1765-01-30 Livro 7.º de registo de baptismos dos Canhas (1751/1765) | D2/B1/E7/PC/484 True Atente-se: f. 222-222 v.º - contêm 
+42455 PT/ABM/PPTS01/001/00009 DC 1765-02-02 1780-11-22 Livro 8.º de registo de baptismos dos Canhas (1765/1780) | D2/B1/E7/PD/485 False Atente-se: f. 10 - contém um regis
+42493 PT/ABM/PPTS01/001/00010 DC 1780-11-28 1790-06-28 Livro 9.º de registo de baptismos dos Canhas (1780/1790) | D2/B1/E7/PD/486 True Atente-se: f. 123, 156 - contêm um 
+35905 PT/ABM/PPTS01/001/00011 DC 1790-06-29 1798-05-06 Livro 10.º de registo de baptismos dos Canhas (1790/1798) | D2/B1/E7/PD/487 True 
+4943 PT/ABM/PPTS01/001/00012 DC 1798-05-07 1802-11-01 Livro 11.º de registo de baptismos dos Canhas (1798/1802) | D2/B1/E7/PD/488 True 
+42507 PT/ABM/PPTS01/001/00013 DC 1802-11-08 1810-03-01 Livro 12.º de registo de baptismos dos Canhas (1802/1810) | D2/B1/E7/PD/489 True Atente-se: p. 50 - contém um regis
+42511 PT/ABM/PPTS01/001/00014 DC 1810-03-04 1817-04-17 Livro 13.º de registo de baptismos dos Canhas (1810/1817) | D2/B1/E7/PD/490 True Atente-se: f. 15 v.º, 24 v.º - con
+41138 PT/ABM/PPTS01/001/00015 DC 1817-04-19 1821-10-04 Livro 14.º de registo de baptismos dos Canhas (1817/1821) | D2/B1/E7/PD/491 True Atente-se: f. 7 - contém uma justi
+3826 PT/ABM/PPTS01/001/00016 DC 1821-10-07 1825-12-09 Livro 15.º de registo de baptismos dos Canhas (1821/1825) | D2/B1/E7/PD/492 True 
+42525 PT/ABM/PPTS01/001/00017 DC 1825-12-10 1831-12-28 Livro 16.º de registo de baptismos dos Canhas (1825/1831) | D2/B1/E7/PD/493 True Atente-se: f. 20 v.º - contém um r
+4949 PT/ABM/PPTS01/001/00018 DC 1832-01-01 1836-11-13 Livro 17.º de registo de baptismos dos Canhas (1832/1836) | D2/B1/E7/PE/494 True 
+== filter.CompleteUnitId.Like=PT/ABM/PPTS03/00*&filter.DescriptionLevel.In=DC 203
+23990 PT/ABM/PPTS03/001/00001 DC 1579-04-15 1614-09-07 Livro 1.º misto de registo de baptismos da Ponta do Sol (1579/1614) | D2/B1/E6/PE/433 True Atente-se: f. 9-133 - co
+44085 PT/ABM/PPTS03/001/00002 DC 1614-10-14 1641-03-31 Livro 2.º de registo de baptismos da Ponta do Sol (1614/1641) | D2/B1/E6/PE/434 True Atente-se: f. 4 - contém regis
+44101 PT/ABM/PPTS03/001/00003 DC 1641-08-22 1677-12-01 Livro 3.º de registo de baptismos da Ponta do Sol ([1641]/1677) | D2/B1/E6/PE/435 True Atente-se: f. 1-23 (num. a l
+36108 PT/ABM/PPTS03/001/00004 DC 1677-12-14 1695-12-01 Livro 4.º de registo de baptismos da Ponta do Sol (1677/1695) | D2/B1/E6/PE/436 True Atente-se: f. 1 (a lápis) - co
+2917 PT/ABM/PPTS03/001/00005 DC 1696-09-23 1731-10-30 Livro de registo de baptismos da Ponta do Sol (1695-1731) | Mf. 663 False 
+23992 PT/ABM/PPTS03/001/00006 DC 1696-01-08 1713-04-23 Livro 5.º de registo de baptismos da Ponta do Sol (1696/1713) | D2/B1/E6/PE/437 True 
+23988 PT/ABM/PPTS03/001/00007 DC 1714-09-15 1729-04-01 Livro 6.º de registo de baptismos da Ponta do Sol (1714/1729) | D2/B1/E6/PE/438 True 
+23989 PT/ABM/PPTS03/001/00008 DC 1731-05-24 1740-11-27 Livro 7.º de registo de baptismos da Ponta do Sol (1731/1740) | D2/B1/E6/PE/439 True Atente-se: f. 113-115 - contêm
+23994 PT/ABM/PPTS03/001/00009 DC 1740-12-12 1747-05-27 Livro 8.º de registo de baptismos da Ponta do Sol (1740/1747) | D2/B1/E6/PE/440 True 
+37297 PT/ABM/PPTS03/001/00010 DC 1747-05-09 1760-11-22 Livro 9.º de registo de baptismos da Ponta do Sol (1747/1760) | D2/B1/E6/PE/441 True Atente-se: f. 272 v.º - contém
+7634 PT/ABM/PPTS03/001/00011 DC 1762-04-18 1774-04-27 Livro 10.º de registo de baptismos da Ponta do Sol (1762/1774) | D2/B1/E7/PA/442 True Atente-se: f. 202 v.º - contém
+32435 PT/ABM/PPTS03/001/00012 DC 1774-05-03 1783-08-10 Livro 11.º de registo de baptismos da Ponta do Sol (1774/1783) | D2/B1/E7/PA/443 True Atente-se:  f. 75 - contém um
+32440 PT/ABM/PPTS03/001/00013 DC 1783-09-12 1789-08-11 Livro 12.º de registo de baptismos da Ponta do Sol (1783/1789) | D2/B1/E7/PA/444 True Atente-se:  f. 12 - contém um
+32441 PT/ABM/PPTS03/001/00014 DC 1789-08-16 1795-08-09 Livro 13.º de registo de baptismos da Ponta do Sol (1789/1795) | D2/B1/E7/PA/445 True Atente-se:  f. 137 v.º - cont
+32447 PT/ABM/PPTS03/001/00015 DC 1795-08-10 1798-08-09 Livro 14.º de registo de baptismos da Ponta do Sol (1795/1798) | D2/B1/E7/PA/446 True 
+32450 PT/ABM/PPTS03/001/00016 DC 1798-08-10 1802-04-27 Livro 15.º de registo de baptismos da Ponta do Sol (1798/1802) | D2/B1/E7/PA/447 True Atente-se:  f. 55 v.º - conté
+1143 PT/ABM/PPTS03/001/00017 DC 1802-05-05 1807-11-24 Livro 16.º de registo de baptismos da Ponta do Sol (1802/1807) | D2/B1/E7/PA/448 True Atente-se: f. 14 - contém um r
+1149 PT/ABM/PPTS03/001/00018 DC 1807-11-30 1814-06-05 Livro 17.º de registo de baptismos da Ponta do Sol (1807/1814) | D2/B1/E7/PA/449 True Atente-se: f. 11 - contém um r
+1617 PT/ABM/PPTS03/001/00019 DC 1814-06-03 1828-09-08 Livro 18.º de registo de baptismos da Ponta do Sol (1814/1828) | D2/B1/E7/PB/450 True Atente-se: f. 1 - contém um re
+48721 PT/ABM/PPTS03/002/00001 DC 1565-09-30 1652-11-25 Livro 1.º de registo de casamentos da Ponta do Sol (1565/1652) | D2/B1/E7/PB/454 True 
+48722 PT/ABM/PPTS03/002/00002 DC 1652-11-26 1690-09-24 Livro 2.º de registo de casamentos da Ponta do Sol (1652/1690) | D2/B1/E7/PB/455 True 
+2711 PT/ABM/PPTS03/002/00003 DC 1690-11-10 1731-02-01 Livro 3.º de registo de casamentos da Ponta do Sol (1690/1731) | D2/B1/E7/PB/456 True 
+2714 PT/ABM/PPTS03/002/00004 DC 1731-04-07 1748-12-16 Livro 4.º de registo de casamentos da Ponta do Sol (1731/1748) | D2/B1/E7/PB/457 True Atente-se:  f. 42 - contém um 
+2712 PT/ABM/PPTS03/002/00005 DC 1749-01-28 1763-02-10 Livro 5.º de registo de casamentos da Ponta do Sol (1749/1763) | D2/B1/E7/PB/458 True Atente-se: f. 105 - contém um 
+41959 PT/ABM/PPTS03/002/00006 DC 1763-04-18 1791-03-07 Livro 6.º de registo de casamentos da Ponta do Sol (1763/1791) | D2/B1/E7/PB/459 True Atente-se:  f. 3 v.º - contém
+2717 PT/ABM/PPTS03/002/00007 DC 1791-05-06 1802-06-21 Livro 7.º de registo de casamentos da Ponta do Sol (1791/1802) | D2/B1/E7/PB/460 True Atente-se: f. 6 - contém um re
+36099 PT/ABM/PPTS03/002/00008 DC 1798 1816-02-22 Livro 8.º de registo de casamentos da Ponta do Sol (1802/1816) | D2/B1/E7/PB/461 True Atente-se: f. 92 v.º - contém um re
+35891 PT/ABM/PPTS03/002/00009 DC 1816-02-26 1826-11-11 Livro 9.º de registo de casamentos da Ponta do Sol (1816/1826) | D2/B1/E7/PB/462 True 
+36003 PT/ABM/PPTS03/003/00001 DC 1580-06-16 1624-02-27 Livro 1.º misto de registo de óbitos da Ponta do Sol (1580/16[24]) | D2/B1/E6/PE/433 True Atente-se: f. 1-11 - cont
+2744 PT/ABM/PPTS03/003/00002 DC 1665-06-01 1703-05-21 Livro de registo de óbitos da Ponta do Sol (1665/1703) | Mf. 663; mf. 699 True Atente-se: inclui o microfilme do fra
+41897 PT/ABM/PPTS03/003/00003 DC 1703-06-06 1730-09-15 Livro 4.º de registo de óbitos da Ponta do Sol (1703/1730) | D2/B1/E7/PC/465 True Atente-se: f. 124 v.º - contém um
+2555 PT/ABM/PPTS03/003/00004 DC 1730-09-16 1743-12-24 Livro 5.º de registo de óbitos da Ponta do Sol (1730/1743) | D2/B1/E7/PC/466 True 
+41887 PT/ABM/PPTS03/003/00005 DC 1744-01-12 1761-05-14 Livro 6.º de registo de óbitos da Ponta do Sol (1744/1761) | D2/B1/E7/PC/467 True Atente-se: f. 120 v.º - contém um
+2746 PT/ABM/PPTS03/003/00006 DC 1761-05-14 1779-10-04 Livro 7.º de registo de óbitos da Ponta do Sol (1761/1779) | D2/B1/E7/PC/468 True Atente-se: f. 66 - contém um regis
+41984 PT/ABM/PPTS03/003/00007 DC 1779-10-20 1797-03-19 Livro 8.º de registo de óbitos da Ponta do Sol (1779/1797) | D2/B1/E7/PC/469 True Atente-se: f. 57 v.º, 91, 128 v.º
+42051 PT/ABM/PPTS03/003/00008 DC 1797-04-25 1806-11-26 Livro 9.º de registo de óbitos da Ponta do Sol (1797/1806) | D2/B1/E7/PC/470 True Atente-se: a primeira folha que n
+42062 PT/ABM/PPTS03/003/00009 DC 1806-12-02 1819-12-28 Livro 10.º de registo de óbitos da Ponta do Sol (1806/1819) | D2/B1/E7/PC/471 True Atente-se: f. 68, 98 v.º, 138 v.
+2992 PT/ABM/PPTS03/003/00010 DC 1819-12-29 1828-01-10 Livro 11.º de registo de óbitos da Ponta do Sol (1819/1828) | D2/B1/E7/PC/472 True 
+== filter.DescriptionLevel.In=D&filter.UnitTitle.ContainsAllWords=Filipe João Maria da Luz 4
+2471674 PT/ABM/PCLT01/001/00010/000623 D 1803-01-12 1803-01-12 Registo de batismo: João; Pai: Filipe Gonçalves; Mãe: Luzia Maria. | Liv. 1024, f. 122 False 
+2420689 PT/ABM/PCLT04/001/00011/000708 D 1827-04-11 1827-04-11 Registo de batismo n.º 708: Filipa; Pai: João Correia Falcão; Mãe: Luzia Maria da Câmara. | Liv. 1088 False 
+168656 PT/ABM/PPTS01/002/00005/000122 D 1761 1761 Registo de casamento: João Filipe Vieira c.c. Maria da Luz | Liv. 497, f. 53 True 
+608754 PT/ABM/PPTS03/001/00049/000066 D 1885-06-14 1885-06-14 Registo de batismo n.º 66: João. Pai: José da Silva Filipe; Mãe: Maria da Luz | Liv. 4143 A, f. 30-30 v.º True 
+== filter.DescriptionLevel.In=D&filter.UnitTitle.ContainsAllWords=João Filipe Maria da Luz 4
+2471674 PT/ABM/PCLT01/001/00010/000623 D 1803-01-12 1803-01-12 Registo de batismo: João; Pai: Filipe Gonçalves; Mãe: Luzia Maria. | Liv. 1024, f. 122 False 
+2420689 PT/ABM/PCLT04/001/00011/000708 D 1827-04-11 1827-04-11 Registo de batismo n.º 708: Filipa; Pai: João Correia Falcão; Mãe: Luzia Maria da Câmara. | Liv. 1088 False 
+168656 PT/ABM/PPTS01/002/00005/000122 D 1761 1761 Registo de casamento: João Filipe Vieira c.c. Maria da Luz | Liv. 497, f. 53 True 
+608754 PT/ABM/PPTS03/001/00049/000066 D 1885-06-14 1885-06-14 Registo de batismo n.º 66: João. Pai: José da Silva Filipe; Mãe: Maria da Luz | Liv. 4143 A, f. 30-30 v.º True 
+== filter.DescriptionLevel.In=D&filter.UnitTitle.ContainsAllWords=Filipe Vieira Maria da Luz 2
+2432665 PT/ABM/PPTS01/001/00015/000112 D 1818-03-05 1818-03-05 Registo de batismo n.º 112: Maria; Pai: Filipe Vieira da Luz; Mãe: Antónia da Silva. | Liv. 491, f. 23 v.º False 
+168656 PT/ABM/PPTS01/002/00005/000122 D 1761 1761 Registo de casamento: João Filipe Vieira c.c. Maria da Luz | Liv. 497, f. 53 True 

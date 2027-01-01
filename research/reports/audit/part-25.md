@@ -1,0 +1,23 @@
+# Audit part 25: links where line number mod 30 = 25
+
+15 links. 15 hold (scan read). None doubtful, wrong or unchecked.
+
+Images are in `/private/tmp/claude-501/s/941281921152/scratchpad/audit/25/`. They are copies of scans already held in the repository or downloaded earlier in this session; nothing was fetched again from the Archive. Rival checks used `scripts/q.py` (catalogue titles only) for some links, not all.
+
+| # | Link | Verdict | Record | Image | What I saw |
+|---|------|---------|--------|-------|------------|
+| 1 | manuel-vieira-cha-cha-m1828, father francisco-vieira-m1797 | holds (scan read) | 167501 | 167501-1.jpg | Canhas, 28 May 1828. Manoel Vieira, son of Francisco Vieira and Barbora Gonsalves, marries Maria da Silva. I did not reread 166315 or the rejected 1819 entry (167971). |
+| 2 | francisco-da-costa-m1793, mother ana-dos-santos-m1751 | holds (scan read) | 169280 | 169280-1.jpg, 169280-b41778-0500.jpg | Canhas, 15 January 1793. The parents are on the second page (f.250): Francisco, son of Estevam da Costa and Anna dos Santos, of Ponta do Sol. |
+| 3 | antonia-goncalves-m1773, mother maria-goncalves-parent-m1773 | holds (scan read) | 168862 | 168862-1.jpg | Canhas, 23 February 1773. Bride is daughter of Francisco Pereira and Maria Gonçalves, both dead. |
+| 4 | antonio-da-silva-coelho-m1754, mother isabel-da-silva-parent-m1754 | holds (scan read) | 168543 | 168543-1.jpg | 10 June 1754. Son of António Coelho and Izabel da Sylva. |
+| 5 | luisa-maria-de-gouveia-m1732, father inacio-de-gouveia-m1709 | holds (scan read) | 170001 | b495-208.jpg (f.103) | October 1732. Bride is daughter of Inácio de Gouveia and Isabel Vieira; the paternal grandparents are Inácio de Gouveia and Maria, which separates him from other men of the name. |
+| 6 | ana-pita-m1720, father manuel-rodrigues-pita-m1682 | holds (scan read) | 169809, 168562 | b495-126.jpg (f.62), 168562-1.jpg | January 1720: Anna Pita, daughter of Manoel Rodrigues Pita and Maria Vieira. 1755: her son's marriage names the same maternal grandparents. |
+| 7 | isabel-da-silva-parent-m1754, mother isabel-rodrigues-grandparent-m1754-2 | holds (scan read) | 168543 | 168543-1.jpg | The groom's maternal grandparents are Amaro Martins and Izabel Rodrigues. The link rests on this one grandparent statement. |
+| 8 | isabel-henriques-m1703, father francisco-coelho-henriques-m1665 | holds (scan read) | 169642, 170287 | b495-55.jpg (f.26v), 170287-1.jpg | 20 August 1703: Izabel Henriques, daughter of Francisco Coelho Henriques and Maria Pita. The 1665 entry marries Francisco Coelho Henriques to Maria Pita. |
+| 9 | jose-ferreira-de-azevedo-m1705, father bartolomeu-or-domingos-ferreira-de-azevedo-parent-m1705 | holds (scan read) | 169664 | 169664-b41777-0062.jpg (f.30), 169664-name.jpg | 21 September 1705. Joseph Ferreira, son of Francisco (abbreviated, faint) Ferreira de Azeredo and Maria de Ponte. Only one such couple in the catalogue (170335, 1673). The image attached to 169664 is the wrong page. |
+| 10 | ana-fernandes-m1700, father manuel-fernandes-do-lanco-parent-m1700 | holds (scan read) | 169592 | b495-37.jpg (f.17v) | 5 September 1700. Anna Fernandes, daughter of Manoel Fernandes "do Lanço" and Maria Rodrigues, marries Francisco Gomes Jardim. |
+| 11 | manuel-rodrigues-loreto-m1677, father manuel-rodrigues-loreto-o-moco-m1642 | holds (scan read) | 170368 | 170368-1.jpg | 5 July 1677. Son of Manoel Rodrigues Loreto and Leanor Fernandes (dead). The wife's name ties the father to the 1642 husband; this entry does not say "o Moço". |
+| 12 | francisco-fernandes-m1651, mother ines-fernandes-parent-m1651 | holds (scan read) | 198957 | 198957-1146-198v.jpg | Estreito de Câmara de Lobos, 17 August 1651. Francisco Fernandes, son of António Fernandes and Inês Fernandes, both dead, marries Anna Marques. The catalogue record has no image attached; the scan is from book 1146. |
+| 13 | gaspar-rodrigues-m1656, father sebastiao-rodrigues-parent-m1656 | holds (scan read) | 170230 | 170230-1.jpg | 27 November 1656. Gaspar Rodrigues, son of Sebastião Rodrigues and Maria Lopes. This says nothing about Sebastião's own parents. |
+| 14 | maria-fernandes-m1612, mother maria-fernandes-parent-m1612-2 | holds (scan read) | 170523 | 170523-1.jpg | 3 September 1612. Bride is daughter of a dead man surnamed Enes and Maria Fernandes. |
+| 15 | briolanja-rodrigues-m1569, mother ines-rodrigues-parent-m1569 | holds (scan read) | 602751 | 602751-48721-009.jpg, 602751-crop.jpg | Ponta do Sol, 20 November 1569. Briolanja Rodrigues, daughter of João Fernandes and Inês Rodrigues, marries Baltasar Fernandes. |

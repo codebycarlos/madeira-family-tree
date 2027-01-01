@@ -1,0 +1,8 @@
+crop_g/B41016-199.jpg 
+crop_g/B41016-199v.jpg 
+crop_g/B41016-200.jpg 
+crop_g/B41016-200v.jpg 
+crop_g/B23729-011.jpg 
+crop_g/B23729-111.jpg 
+crop_g/B23729-150.jpg 
+crop_g/B23729-150v.jpg 

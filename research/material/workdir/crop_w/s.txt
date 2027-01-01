@@ -1,0 +1,25 @@
+== Garcia 3
+230092 PT/ABM/PPTS02/002/00002/000004 1593 Registo de casamento: João Garcês c.c. Maria Vieira 
+602999 PT/ABM/PPTS03/002/00001/000273 1609 Registo de casamento: Manuel Martins c.c. Leonor Garcia 
+602486 PT/ABM/PPTS03/002/00002/000023 1655 Registo de casamento: João Rodrigues Garcês c.c. Maria Rodrigues 
+== Maria Vieira 13
+170503 PT/ABM/PPTS01/002/00001/000037 1598 Registo de casamento: António Enes c.c. Maria Vieira 
+170581 PT/ABM/PPTS01/002/00001/000116 1629 Registo de casamento: André Vieira c.c. Maria de Sousa 
+170591 PT/ABM/PPTS01/002/00001/000126 1632 Registo de casamento: Gaspar Gonçalves c.c. Maria Vieira 
+170613 PT/ABM/PPTS01/002/00001/000149 1634 Registo de casamento: Gonçalo Dias c.c. Maria Vieira 
+170212 PT/ABM/PPTS01/002/00002/000058 1651 Registo de casamento: Baltazar Coelho c.c. Maria Vieira 
+170246 PT/ABM/PPTS01/002/00002/000091 1659 Registo de casamento: João Henriques c.c. Maria Vieira 
+170248 PT/ABM/PPTS01/002/00002/000093 1659 Registo de casamento: Gaspar Fernandes Henriques c.c. Maria Vieira 
+230092 PT/ABM/PPTS02/002/00002/000004 1593 Registo de casamento: João Garcês c.c. Maria Vieira 
+230053 PT/ABM/PPTS02/002/00003/000016 1639 Registo de casamento: Belchior Gonçalves c.c. Maria Vieira 
+631371 PT/ABM/PPTS03 1565 Paróquia da Ponta do Sol Este  é um arquivo paroquial bastante representativo em termos quer de volume, quer de diversidade da documentação. A par das habituais séries de regi
+602882 PT/ABM/PPTS03/002/00001/000155 1590 Registo de casamento: João Brás Vieira c.c. Maria Coelho 
+603200 PT/ABM/PPTS03/002/00001/000473 1640 Registo de casamento: Domingos Fernandes c.c. Maria Vieira dos Anjos 
+603232 PT/ABM/PPTS03/002/00001/000505 1646-02-04 Registo de casamento: Baltazar Vieira c.c. Inês Rodrigues Pai do nubente: Manuel Vieira; Mãe do nubente: Ana Fernandes; Pai da nubente: Manuel da Costa; Mãe da nubente: Maria da Silva.
+== Antónia Vieira 1
+603060 PT/ABM/PPTS03/002/00001/000333 1616 Registo de casamento: Manuel Rodrigues c.c. Antónia Vieira 
+== Garcia Ponta do Sol 3
+1152036 PT/ABM/JRC/B/036/0007/00009 1586 Capela de Álvaro de Ornelas Saavedra, fidalgo da casa d’el-rei, e de sua segunda mulher Branca Fernandes de Abreu, filha de João Fernandes do Arco DOCUMENTO/DATA DE INSTITUIÇÃO: testamento de mão comum feito em 1517-01-18, aprovado em 1518-02-17, sobre o Porto Novo, na sua quinta e casas de morad
+2480636 PT/ABM/JRC/B/036/0036/00005 1593 Capela de João Gonçalves da Câmara, segundo capitão donatário do Funchal DOCUMENTO/DATA DE INSTITUIÇÃO: testamento feito em 1499-06-21, codicilo de 25-03-1501. ENCARGOS (ANUAIS): missa quotidiana por 14.000 réis, na capela 
+2762878 PT/ABM/JRC/B/036/0133/00017 1556 Capela de Rodrigo Enes "o Coxo" (ou Anes, Eanes) Processo constituído por um volume (incompleto, 353 folhas). Os apensos constam das seguintes cotas e as descrições dos respetivos registos: JRC, 81-3
+== Garcia Canhas 0
