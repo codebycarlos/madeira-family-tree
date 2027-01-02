@@ -12,7 +12,7 @@ father_grade: Proven
 mother: ines-baptista-m1658
 mother_grade: Proven
 parent_records: [123373]
-weakest_link: Probable
+weakest_link: Proven
 reports: [sergio-luisana/luisana/summary]
 ---
 

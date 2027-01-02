@@ -60,6 +60,57 @@ STORIES = {
                  "A passport shows a plan to travel, not that she went."],
         "event": "Probably her. A passport does not show she went", "unknown": "Whether she travelled, arrived or stayed",
         "records": ["844414"], "words": "brazil passport emigration"},
+    'joaquim-rodrigues-1865': {
+        "title": 'Married again at 61',
+        "text": [
+            'Who this is: Luisana’s great-grandfather.',
+            'His first wife died in May 1926. In December that year, aged 61, he married Carolina Melim, who was 21.',
+            'Their son Eduardo married in 1953.',
+            'Joaquim died in 1949, aged 83.',
+        ],
+        "event": 'Recorded',
+        "unknown": 'No record read gives a reason for the marriage.',
+        "records": ['735173', '594697', '739903'],
+        "words": 'remarried widower age gap',
+    },
+    'maria-de-sousa-jardim-1896': {
+        "title": 'From Santo António da Serra to Bolívar',
+        "text": [
+            'Who this is: Luisana’s great-grandmother.',
+            'She married José de Freitas Spínola in 1918.',
+            'By 1955 the family had a link to Caracas.',
+            'A note beside her baptism says she died in Bolívar, Venezuela, in 1985.',
+        ],
+        "event": 'Recorded',
+        "unknown": 'When she went to Venezuela and which town she lived in.',
+        "records": ['406088', '734043', '740429', '741416'],
+        "words": 'Venezuela Caracas Bolivar emigration',
+    },
+    'francisco-de-freitas-spinola-m1847': {
+        "title": 'The Spínola name',
+        "text": [
+            'Who this is: a great-great-great-grandfather of Luisana.',
+            'His parents married at Machico in 1794. Several records together prove the link; no single one states it.',
+            'His 1887 death entry gives his mother a different name.',
+            'The line above 1751 is only probable.',
+        ],
+        "event": 'Recorded',
+        "unknown": 'Which of the baptisms under this name is his is only probable.',
+        "records": ['407688', '212605', '213634'],
+        "words": 'Spinola Espinola Madeira da Igreja',
+    },
+    'manuel-de-sousa-jardim-1831': {
+        "title": 'To Hawaii and São Paulo',
+        "text": [
+            'Who this is: Luisana’s great-great-grandfather.',
+            'His sister Augusta probably sailed to Honolulu in 1883.',
+            'Older daughters of his, probably half-sisters of Maria born in 1896, applied for passports to Brazil. The São Paulo hostel index matches two of them.',
+        ],
+        "event": 'Probably',
+        "unknown": 'The São Paulo register pages have not been read.',
+        "records": ['809611', '850080', '788720', '785278'],
+        "words": 'Hawaii Brazil passport emigration',
+    },
 }
 
 

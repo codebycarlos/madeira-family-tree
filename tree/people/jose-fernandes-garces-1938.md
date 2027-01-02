@@ -29,3 +29,7 @@ Records for this step: [733129](https://arquivo-abm.madeira.gov.pt/descriptions/
 ## Child on this line
 
 - [José Nelson Fernandes Fernandes](jose-nelson-fernandes-fernandes-1964.md)
+
+## Notes
+
+- The couple were in Caracas by November 1962, when a son was born; his baptism scan names both ([report](../../research/reports/sources/venezuela-25.md)).

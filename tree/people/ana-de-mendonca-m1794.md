@@ -12,7 +12,7 @@ father_grade: Proven
 mother: maria-de-mendonca-parent-m1794
 mother_grade: Proven
 parent_records: [212605]
-weakest_link: Probable
+weakest_link: Proven
 reports: [sergio-luisana/luisana/summary]
 ---
 

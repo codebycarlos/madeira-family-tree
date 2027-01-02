@@ -35,3 +35,4 @@ Records for this step: [2676218](https://arquivo-abm.madeira.gov.pt/descriptions
 
 - Brother of [Augusta Vieira Chá-Chá](augusta-vieira-cha-cha.md), so the two trees share everything above their parents.
 - May be living, so this page holds only the name, family links and marriage.
+- He and his wife were in Venezuela by 1968, when a daughter was baptised ([report](../../research/reports/sources/venezuela-19.md)).

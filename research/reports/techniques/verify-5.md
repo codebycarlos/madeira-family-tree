@@ -36,7 +36,7 @@ No claim was rejected.
 | 29 | manoel-de-melim-parent-m1795: Manoel de Melim and Constantina de Gouveia | 213599 | Holds, Proven | 10 Nov 1749 entry read at image 85 of object 1465. Tie between the 1749 groom and the 1795 father is by the couple's names; I did not re-read 1795. |
 | 30 | maria-de-jesus-m1799: Filipe Gonçalves and Antónia Baptista | 123126-123127 | Holds, Proven | The people file still has Probable. |
 | 31 | antonia-maria-parent-m1813: António Rodrigues Galvão and Martinha dos Santos | 523059, 167384 | Holds, Proven | 1813 entry names Antónia Maria of Tábua, wife of António José Gonçalves, living at Anjos; it matches the 1783 marriage. |
-| 32 | Francisco Vieira Leonardo: Leonardo Vieira and Isabel Henriques | 168345 | Holds, Proven | Identity with 'the family' rests on spouse, place and byname. |
+| 32 | Francisco Vieira the family: Leonardo Vieira and Isabel Henriques | 168345 | Holds, Proven | Identity with 'the family' rests on spouse, place and byname. |
 | 33 | manoel-da-silva-m1831: António da Silva and Ignes da Silva | 167586 | Holds, Proven |  |
 | 34 | jose-de-nobrega-m1844: Francisco de Nóbrega and Ana de Jesus | 415049 | Holds, Proven |  |
 | 35 | José Correia: António Correia and Antónia Baptista | 414266 | Holds, Proven | 21 Sep 1783, bride Joana Gomes (book 968 image 108). Tie to Nicolau (414000) not re-read. |

@@ -35,3 +35,4 @@ Records for this step: [2676207](https://arquivo-abm.madeira.gov.pt/descriptions
 
 - She may be living, so this page holds only her name, her marriage and her parents.
 - Her family confirmed who her parents were, so both links are graded Confirmed. The catalogue entry for her 1966 marriage names the same two people, and they match the couple married in Canhas in 1930. No report records a reading of the scan.
+- Three children of this couple were baptised in Maracay and Turmero from 1968 to 1970; the scans name both parents ([report](../../research/reports/sources/venezuela-20.md)).

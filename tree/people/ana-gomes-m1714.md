@@ -12,7 +12,7 @@ father_grade: Proven
 mother: domingas-gomes-m1680
 mother_grade: Proven
 parent_records: [255756, 255572]
-weakest_link: Probable
+weakest_link: Proven
 reports: [sergio-luisana/luisana/summary]
 ---
 

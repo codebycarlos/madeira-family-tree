@@ -35,7 +35,7 @@ Each claim was tested against the record image unless the row says otherwise. Re
 | 29 | Isabel Gonçalves da Conceição | 168649 (continues on the next image, 168650-1.jpg) | Proven | Proven | Parents and all four grandparents read as claimed |
 | 30 | jose-de-freitas-m1799 | 123126, 123127 | Proven | Proven | Son of António de Freitas and Domingas Jerónima. A first wrong mother's name is struck out in the entry |
 | 31 | antonio-goncalves-parent-m1813 | 523059 (with 167384) | Proven | Proven | 1783 groom is the son of Manuel Gonçalves dos Anjos and Maria Pita. 167384 not reopened; an earlier report reads the same couple there |
-| 32 | teresa-m1820 | 167986 | Proven | Proven | Daughter of Francisco Vieira Leonardo and Mariana Fernandes |
+| 32 | teresa-m1820 | 167986 | Proven | Proven | Daughter of Francisco Vieira the family and Mariana Fernandes |
 | 33 | francisco-goncalves-pita-1826 | 42525 f.9 | Proven | Proven | Baptised 21 April 1826: son of Pedro Gonçalves Pita and Francisca Teodora |
 | 34 | francisco-de-nobrega-parent-m1844 | 413919 | Proven | Proven | 1811 groom: son of Francisco de Nóbrega, of Caniço, and Luzia da Conceição |
 | 35 | Luzia da Conceição | 414309 (book 968 f.70v-71) | Proven | Proven | 30 October 1788: widow of José Gomes, daughter of José da Costa and Ana de Araújo. The groom was a widower too |

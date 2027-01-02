@@ -6,7 +6,7 @@ father: unknown
 father_grade: none
 mother: unknown
 mother_grade: none
-spouse: leonardo-vieira-grandparent-m1820
+spouse: fernandes-spinola-vieira-grandparent-m1820
 parent_records: []
 weakest_link: Proven
 reports: [techniques]
@@ -21,8 +21,8 @@ reports: [techniques]
 
 ## Marriage
 
-- Spouse: [Leonardo Vieira](leonardo-vieira-grandparent-m1820.md)
+- Spouse: [Leonardo Vieira](fernandes-spinola-vieira-grandparent-m1820.md)
 
 ## Child on this line
 
-- [Francisco Vieira Leonardo](francisco-vieira-leonardo-parent-m1820.md)
+- [Francisco Vieira the family](francisco-vieira-fernandes-spinola-parent-m1820.md)

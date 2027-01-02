@@ -7,7 +7,7 @@ mother: thereza-de-jesus-grandparent-m1820
 father_grade: Proven
 mother_grade: Proven
 parent_records: [168345]
-spouse: francisco-vieira-leonardo-parent-m1820
+spouse: francisco-vieira-fernandes-spinola-parent-m1820
 weakest_link: Proven
 reports: [techniques]
 ---
@@ -23,7 +23,7 @@ Records for this step: [168345](https://arquivo-abm.madeira.gov.pt/descriptions/
 
 ## Marriage
 
-- Spouse: [Francisco Vieira Leonardo](francisco-vieira-leonardo-parent-m1820.md)
+- Spouse: [Francisco Vieira the family](francisco-vieira-fernandes-spinola-parent-m1820.md)
 
 ## Child on this line
 

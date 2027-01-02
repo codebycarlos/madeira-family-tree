@@ -39,3 +39,4 @@ Records for this step: [2605776](https://arquivo-abm.madeira.gov.pt/descriptions
 ## Notes
 
 - Born 8 February 1915, not 17 April. A margin note records her death in Caracas on 2000 ([730158](https://arquivo-abm.madeira.gov.pt/descriptions/730158)).
+- A son born in Canhas married in Caracas in 1972, and the entry, read on the scan, names this couple as his parents ([report](../../research/reports/sources/venezuela-28.md)).

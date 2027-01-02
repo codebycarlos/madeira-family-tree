@@ -34,3 +34,7 @@ Records for this step: [165646](https://arquivo-abm.madeira.gov.pt/descriptions/
 ## Child on this line
 
 - [José Fernandes Garcês](jose-fernandes-garces-1938.md)
+
+## Notes
+
+- A son born in Canhas married in Caracas in 1972, and the entry, read on the scan, names this couple as his parents ([report](../../research/reports/sources/venezuela-28.md)).

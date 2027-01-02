@@ -12,7 +12,7 @@ father_grade: Proven
 mother: maria-de-olim-m1751
 mother_grade: Proven
 parent_records: [212605, 213634]
-weakest_link: Probable
+weakest_link: Proven
 reports: [sergio-luisana/luisana/summary]
 ---
 
@@ -37,4 +37,4 @@ Records for this step: [212605](https://arquivo-abm.madeira.gov.pt/descriptions/
 
 ## Notes
 
-- The 1847 marriage proves the names of the parents of the groom. That they are the couple married in 1794 is **Probable**. His own parents are **Proven**: the couple married on 18 February 1751 ([213634](https://arquivo-abm.madeira.gov.pt/descriptions/213634)).
+- That he and Ana de Mendonça are the parents named in the 1847 marriage is **Proven** by a chain of scans: their 1794 marriage, the 1810 baptism of their son Gaspar and his 1833 death entry ([verdict](../../research/reports/sergio-luisana/spinola-link/verdict.md)). His own parents are **Proven**: the couple married on 18 February 1751 ([213634](https://arquivo-abm.madeira.gov.pt/descriptions/213634)).

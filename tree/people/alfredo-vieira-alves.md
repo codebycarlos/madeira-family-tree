@@ -35,3 +35,4 @@ Records for this step: [2676207](https://arquivo-abm.madeira.gov.pt/descriptions
 
 - He has died and is buried at Canhas (family statement). No date or burial record has been found.
 - The catalogue entry names his parents. Nobody has read the scan.
+- Three children of this couple were baptised in Maracay and Turmero from 1968 to 1970; the scans name both parents ([report](../../research/reports/sources/venezuela-20.md)).

@@ -12,7 +12,7 @@ father_grade: Proven
 mother: simoa-vieira-m1683
 mother_grade: Proven
 parent_records: [255756, 213634, 2430702]
-weakest_link: Probable
+weakest_link: Proven
 reports: [sergio-luisana/luisana/summary]
 ---
 

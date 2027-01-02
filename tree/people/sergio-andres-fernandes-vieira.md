@@ -29,3 +29,4 @@ reports: [sergio-luisana/sergio/summary]
 ## Notes
 
 - May be living, so this page holds only the name, family links and marriage.
+- The index of his 1995 baptism in Caracas names both parents (**Archive record**, scan not available) ([report](../../research/reports/sources/venezuela-6.md)).

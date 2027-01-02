@@ -6,7 +6,7 @@ father: unknown
 father_grade: none
 mother: unknown
 mother_grade: none
-spouse: leonardo-de-freitas-m1673
+spouse: fernandes-spinola-de-freitas-m1673
 married: 1673
 parent_records: []
 weakest_link: Probable
@@ -22,7 +22,7 @@ reports: [techniques]
 
 ## Marriage
 
-- Spouse: [Leonardo de Freitas](leonardo-de-freitas-m1673.md)
+- Spouse: [Leonardo de Freitas](fernandes-spinola-de-freitas-m1673.md)
 - Year: 1673
 
 ## Child on this line

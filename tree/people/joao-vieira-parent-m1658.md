@@ -7,7 +7,7 @@ father_grade: none
 mother: unknown
 mother_grade: none
 parent_records: []
-weakest_link: Probable
+weakest_link: Proven
 reports: [sergio-luisana/luisana/summary]
 ---
 

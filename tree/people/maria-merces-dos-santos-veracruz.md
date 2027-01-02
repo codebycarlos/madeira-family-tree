@@ -33,3 +33,4 @@ Records for this step: [2676218](https://arquivo-abm.madeira.gov.pt/descriptions
 ## Notes
 
 - May be living, so this page holds only the name, family links and marriage.
+- She and her husband were in Venezuela by 1968, when a daughter was baptised ([report](../../research/reports/sources/venezuela-19.md)).

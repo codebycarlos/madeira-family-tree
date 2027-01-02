@@ -39,3 +39,4 @@ Records for this step: [739903](https://arquivo-abm.madeira.gov.pt/descriptions/
 ## Notes
 
 - May be living, so this page holds only the name, family links and marriage.
+- A son born in 1954 married in Venezuela in 1978, and the entry, read on the scan, names this couple as his parents ([report](../../research/reports/sources/venezuela-1.md)).

@@ -17,7 +17,7 @@ António's baptism was not found. The only Canhas baptism book with scans for th
 
 The 1808 entry gives no age and no grandparents. Its witnesses are Roque Fernandes de Gouveia and António João Fernandes. The second shares the name of Teresa's father, António João Garcês, so he may be an uncle or cousin.
 
-Marianna Fernandes, wife of Francisco Vieira Leonardo, is also a daughter of this couple ([climb 17](climb-17.md)). Her baptism is also unread, so it is not a second route to António.
+Marianna Fernandes, wife of Francisco Vieira the family, is also a daughter of this couple ([climb 17](climb-17.md)). Her baptism is also unread, so it is not a second route to António.
 
 ## Where the baptism can be
 
@@ -49,7 +49,7 @@ The scans are in the session scratchpad only, not in `img/` or `research/scans/`
 1. Read book 48627 images 0330 to 0506 by eye for a father Jacinto Fernandes (margins name child and father).
 2. Read book 42493 for a son António of Jacinto Fernandes and Teresa, about 1780 to 1790, if 48627 is negative. Unlikely, since Tereza Rosa de Jesus was born in the 1730s and would be past 45.
 3. Jacinto Fernandes's first marriage to Antónia Maria do Espírito Santo, and his own baptism, in São Pedro, Funchal, about 1715 to 1735.
-4. Baptism of Marianna Fernandes, wife of Francisco Vieira Leonardo, in the same book range. One baptism that names Jacinto and Teresa would settle the Probable link above.
+4. Baptism of Marianna Fernandes, wife of Francisco Vieira the family, in the same book range. One baptism that names Jacinto and Teresa would settle the Probable link above.
 
 ## Requests
 

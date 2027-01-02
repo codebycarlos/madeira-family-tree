@@ -12,7 +12,7 @@ father_grade: Proven
 mother: ana-gomes-m1714
 mother_grade: Proven
 parent_records: [213634]
-weakest_link: Probable
+weakest_link: Proven
 reports: [sergio-luisana/luisana/summary]
 ---
 

@@ -11,6 +11,8 @@ living: unknown
 parent_records: []
 weakest_link: none
 reports: [sergio-luisana/sergio/summary]
+married: 1992
+marriage_grade: Proven
 ---
 
 # Marlene Vieira dos Santos
@@ -23,6 +25,8 @@ reports: [sergio-luisana/sergio/summary]
 ## Marriage
 
 - Spouse: [José Nelson Fernandes Fernandes](jose-nelson-fernandes-fernandes-1964.md)
+- Date: 1992
+- Record: [parish entry](https://www.familysearch.org/ark:/61903/1:1:X9G5-KQ92). **Proven** as this person's marriage.
 
 ## Child on this line
 
@@ -31,3 +35,4 @@ reports: [sergio-luisana/sergio/summary]
 ## Notes
 
 - May be living, so this page holds only the name, family links and marriage.
+- Her 1968 baptism in Caracas and the 1992 marriage entry name the same parents as the family does; both scans were read ([report](../../research/reports/sources/venezuela-21.md)).

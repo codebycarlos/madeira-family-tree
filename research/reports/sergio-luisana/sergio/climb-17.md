@@ -16,7 +16,7 @@ Francisco de Olival Júnior's baptism (about 1853) could not be read, and nothin
 | José de Andrade | António de Andrade (Ferreiro) and Teresa de Jesus | Proven | baptisms of his children [159187](https://arquivo-abm.madeira.gov.pt/descriptions/159187) (1860), [159456](https://arquivo-abm.madeira.gov.pt/descriptions/159456) (1862), [159713](https://arquivo-abm.madeira.gov.pt/descriptions/159713) (1864) |
 | Maria de Jesus | Manoel da Silva (de Ignez) and Marianna Rosa | Proven | same three baptisms |
 | António de Andrade (m. 17 Jan 1820) | João de Andrade (dead) and Quitéria Rosa | Proven | [167985](https://arquivo-abm.madeira.gov.pt/descriptions/167985), text on the [167986](https://arquivo-abm.madeira.gov.pt/descriptions/167986) image |
-| Teresa de Jesus (wife of António) | Francisco Vieira Leonardo and Marianna Fernandes | Proven | same entry |
+| Teresa de Jesus (wife of António) | Francisco Vieira the family and Marianna Fernandes | Proven | same entry |
 | Manoel da Silva (m. 3 Sep 1831) | António da Silva and Ignes da Silva | Proven | [167586](https://arquivo-abm.madeira.gov.pt/descriptions/167586), ends on the [167587](https://arquivo-abm.madeira.gov.pt/descriptions/167587) image |
 | Marianna Rosa (widow of Manoel Gonçalves Pita) | Manoel da Silva da Rocha and Quitéria Rosa | Proven | same entry |
 | Francisco Vieira (m. 13 Aug 1798, widower of Luzia Pita) | Leonardo Vieira and Isabel Henriques | Proven | [168345](https://arquivo-abm.madeira.gov.pt/descriptions/168345) |

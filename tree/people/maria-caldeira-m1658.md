@@ -12,7 +12,7 @@ father_grade: Proven
 mother: ana-caldeira-parent-m1658
 mother_grade: Proven
 parent_records: [510834, 52063]
-weakest_link: Probable
+weakest_link: Proven
 reports: [sergio-luisana/luisana/summary]
 ---
 

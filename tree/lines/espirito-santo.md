@@ -153,7 +153,7 @@
 | 8 | [Francisco Ferreira](../people/francisco-ferreira-m1706.md) | 1706-01-25 | [Francisco Ferreira](../people/francisco-ferreira-parent-m1706.md), Proven | [Maria de Ponte](../people/maria-de-ponte-parent-m1706.md), Proven | Probable |
 | 8 | [Madalena Rodrigues](../people/madalena-rodrigues-m1706.md) | 1706-01-25 | [Manuel Gomes](../people/manuel-gomes-parent-m1706.md), Proven | [Isabel Rodrigues](../people/isabel-rodrigues-parent-m1706.md), Proven | Probable |
 | 8 | [Matias Rodrigues Pantoja](../people/matias-rodrigues-pantoja-parent-m1737.md) |  | [Manuel Rodrigues Rentróia](../people/manuel-rodrigues-rentroia-m1707.md), Proven | [Inácia Rodrigues](../people/inacia-rodrigues-m1707.md), Proven | Probable |
-| 8 | [Maria de Freitas](../people/maria-de-freitas-parent-m1737.md) |  | [Leonardo de Freitas](../people/leonardo-de-freitas-m1673.md), Proven | [Isabel Rodrigues](../people/isabel-rodrigues-m1673.md), Proven | Probable |
+| 8 | [Maria de Freitas](../people/maria-de-freitas-parent-m1737.md) |  | [Leonardo de Freitas](../people/fernandes-spinola-de-freitas-m1673.md), Proven | [Isabel Rodrigues](../people/isabel-rodrigues-m1673.md), Proven | Probable |
 | 8 | [João Coelho](../people/joao-coelho-m1720.md) | 1720-01 | [Manuel Fernandes Braz](../people/manuel-fernandes-braz-m1677.md), Proven | [Maria do Rosário](../people/maria-do-rosario-m1677.md), Proven | Proven |
 | 8 | [Ana Pita](../people/ana-pita-m1720.md) | 1720-01 | [Manuel Rodrigues Pita](../people/manuel-rodrigues-pita-m1682.md), Proven | [Maria Vieira](../people/maria-vieira-m1682.md), Proven | Proven |
 | 8 | [Domingos Gonçalves](../people/domingos-goncalves-m1722.md) | 1722-05-07 | [Manuel Gonçalves Alho](../people/manuel-goncalves-alho-m1697-isabel.md), Proven | [Isabel Rodrigues](../people/isabel-rodrigues-m1697.md), Proven | Proven |
@@ -226,7 +226,7 @@
 | 9 | [Isabel Rodrigues](../people/isabel-rodrigues-parent-m1706.md) |  | unknown | unknown | Probable |
 | 9 | [Manuel Rodrigues Rentróia](../people/manuel-rodrigues-rentroia-m1707.md) | 1707 | unknown | unknown | Probable |
 | 9 | [Inácia Rodrigues](../people/inacia-rodrigues-m1707.md) | 1707 | unknown | unknown | Probable |
-| 9 | [Leonardo de Freitas](../people/leonardo-de-freitas-m1673.md) | 1673 | unknown | unknown | Probable |
+| 9 | [Leonardo de Freitas](../people/fernandes-spinola-de-freitas-m1673.md) | 1673 | unknown | unknown | Probable |
 | 9 | [Isabel Rodrigues](../people/isabel-rodrigues-m1673.md) | 1673 | unknown | unknown | Probable |
 | 9 | [Manuel Fernandes Braz](../people/manuel-fernandes-braz-m1677.md) | 1677-11-22 | [Brás Fernandes](../people/bras-fernandes-m1646.md), Proven | [Isabel Lopes](../people/isabel-lopes-m1646.md), Proven | Proven |
 | 9 | [Maria do Rosário](../people/maria-do-rosario-m1677.md) | 1677-11-22 | [Pedro Fernandes](../people/pedro-fernandes-m1643.md), Proven | [Maria Fernandes](../people/maria-fernandes-m1643.md), Proven | Proven |
